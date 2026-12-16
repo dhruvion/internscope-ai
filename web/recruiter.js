@@ -12,7 +12,7 @@ export function recruiter(root,jobs){
    <div><small>PROJECT OVERVIEW</small><h2>Internscope</h2>
    <p>I’m Dhruv, a B.Tech AI/ML student. I built Internscope to answer a question I had while applying for internships. Which roles match my projects, and what evidence is missing from my résumé?</p>
    <p>I designed the scoring logic, browser interface and a separate Python experiment. The demo uses fictional roles and keeps résumé text on your device.</p>
-   <a class="primary" href="#matches">Try the matcher</a></div>
+   <a class="primary" href="#demo">Try the sample matcher</a></div>
    <div><video poster="/matches.jpg" controls playsinline preload="none" aria-label="Silent walkthrough of ranking, market analytics and tracking" src="/walkthrough.mp4"></video><p class="hint">24-second walkthrough · Silent, with captions</p></div>
   </section>
   <section class="box compare"><small>INTERACTIVE EXPERIMENT</small>

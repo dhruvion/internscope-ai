@@ -1,6 +1,6 @@
 # Internscope · Internship matching and market analysis
 
-[Try the recruiter demo](https://internscope-ai.netlify.app)
+[Try the recruiter demo](https://internscope-ai.netlify.app/#recruiter)
 
 ## Portfolio description
 

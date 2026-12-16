@@ -1,14 +1,14 @@
 # Internscope · Career Lab
 
-[Open Recruiter Mode](https://internscope-ai.netlify.app/#recruiter) · [Open the interactive demo](https://internscope-ai.netlify.app) · [Watch the 24-second walkthrough](docs/walkthrough.mp4) · [Market view](docs/market.jpg)
+[Open Recruiter Mode](https://internscope-ai.netlify.app/#recruiter) · [Find internships](https://internscope-ai.netlify.app/#matches) · [Try the demo](https://internscope-ai.netlify.app/#demo) · [Watch the 24-second walkthrough](docs/walkthrough.mp4) · [Market view](docs/market.jpg)
 
-Compare a résumé with internships, inspect the evidence behind each score and explore skill demand. The public demo contains 12 fictional roles at nine fictional employers. All amounts and eligibility rules are invented for testing.
+Compare a résumé with internships, inspect the evidence behind each score and explore skill demand. Find Internships shows a manually reviewed list of employer postings. Click a title or View details, then Apply Now to complete the form on the employer’s website. No résumé is forwarded. Confirm availability and terms on the linked site. The separate demo and Market view use fictional listings.
 
 ![The sample profile ranked against fictional internships](docs/matches.jpg)
 
 ## Give it a minute
 
-1. Open **Why this score?** under ML Engineering. The sample mentions three of the four skills. SQL is missing.
+1. Select **Try demo** and open **Why this score?** under ML Engineering. The sample mentions three of the four skills. SQL is missing.
 2. Switch to **Web development**. The frontend role moves to the top. Select Interview and open Tracker.
 3. In **Market**, check why 12 roles produce only 11 known monthly stipends.
 4. In **Check a listing**, run the example, remove the fee and guarantee, then run it again.
@@ -51,7 +51,7 @@ flowchart TD
   K --> M[Ridge regression]
 ```
 
-The browser uses an in-memory résumé, a local PDF.js worker and browser storage for fictional role stages only. The optional API is independent. It never receives the browser résumé. It seeds SQLite from `sample.json` using the table and index in `schema.sql`. No real application records, employer feeds or account credentials are included. The GitHub Actions workflow runs the tests and packages the static build on pushes and pull requests.
+The browser uses an in-memory résumé, a local PDF.js worker and browser storage for fictional role stages only. The optional API is independent. It never receives the browser résumé. It seeds SQLite from `sample.json` using the table and index in `schema.sql`. No private application records or account credentials are included. The GitHub Actions workflow runs the tests and packages the static build on pushes and pull requests.
 
 ## Local API
 

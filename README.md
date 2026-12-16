@@ -91,6 +91,10 @@ The browser estimates pay from up to five other-employer roles weighted by share
 
 The interactive comparison runs both models locally. Python exports a vocabulary, IDF-weighted SVD projection and role vectors to `web/projection.js`. Run `python export_model.py` after changing the Python model, then `npm run build`. The Python parity test requires Node and compares five queries against the API, including repeated words and an unknown term. Cosine scores and skill coverage percentages have different scales.
 
-## Optional hosting
+## Netlify deployment
 
-The included Render blueprint defines one free Python web service, with a health check at `/health`. It serves only the synthetic experiments and needs no database credentials. Its SQLite seed is disposable. Deploy from the repository root and verify that the health response reports 12 roles. Keep access logging disabled and send only fictional query text to this experimental API. The public site continues to work while the API is offline.
+Import the existing GitHub repository on Netlify and select the main branch. The netlify.toml file runs the JavaScript tests, builds the site into `dist` and packages the functions separately. No secret keys or production database are required.
+
+The Netlify Function serves the same fictional catalog, health check, ranking and stipend results as the local Python API. It uses the exported scikit-learn model for inference. Training, SQLite and FastAPI remain local. The résumé UI works in the browser and never posts documents to the API.
+
+After deployment, open `/health` to check for 12 roles. Open `/#recruiter` for the walkthrough. The public API accepts fictional examples only. The local static preview does not start Netlify Functions.

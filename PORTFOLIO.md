@@ -1,6 +1,6 @@
 # Internscope · Internship matching and market analysis
 
-[Try the recruiter demo](https://internscope-career-lab-dv.sharphill32769.chatgpt.site)
+[Try the recruiter demo](https://internscope-ai.netlify.app)
 
 ## Portfolio description
 

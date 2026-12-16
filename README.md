@@ -1,6 +1,6 @@
 # Internscope · Career Lab
 
-[Open Recruiter Mode](https://internscope-career-lab-dv.sharphill32769.chatgpt.site/#recruiter) · [Open the interactive demo](https://internscope-career-lab-dv.sharphill32769.chatgpt.site) · [Watch the 24-second walkthrough](docs/walkthrough.mp4) · [Market view](docs/market.jpg)
+[Open Recruiter Mode](https://internscope-ai.netlify.app/#recruiter) · [Open the interactive demo](https://internscope-ai.netlify.app) · [Watch the 24-second walkthrough](docs/walkthrough.mp4) · [Market view](docs/market.jpg)
 
 Compare a résumé with internships, inspect the evidence behind each score and explore skill demand. The public demo contains 12 fictional roles at nine fictional employers. All amounts and eligibility rules are invented for testing.
 
@@ -87,7 +87,7 @@ The browser estimates pay from up to five other-employer roles weighted by share
 
 ## Recruiter Mode
 
-[Explore the project introduction and comparison](https://internscope-career-lab-dv.sharphill32769.chatgpt.site/#recruiter)
+[Explore the project introduction and comparison](https://internscope-ai.netlify.app/#recruiter)
 
 The interactive comparison runs both models locally. Python exports a vocabulary, IDF-weighted SVD projection and role vectors to `web/projection.js`. Run `python export_model.py` after changing the Python model, then `npm run build`. The Python parity test requires Node and compares five queries against the API, including repeated words and an unknown term. Cosine scores and skill coverage percentages have different scales.
 
@@ -97,4 +97,4 @@ Import the existing GitHub repository on Netlify and select the main branch. The
 
 The Netlify Function serves the same fictional catalog, health check, ranking and stipend results as the local Python API. It uses the exported scikit-learn model for inference. Training, SQLite and FastAPI remain local. The résumé UI works in the browser and never posts documents to the API.
 
-After deployment, open `/health` to check for 12 roles. Open `/#recruiter` for the walkthrough. The public API accepts fictional examples only. The local static preview does not start Netlify Functions.
+Open [the live health check](https://internscope-ai.netlify.app/health) to verify that all 12 roles are available. Open `/#recruiter` for the walkthrough. The public API accepts fictional examples only. The local static preview does not start Netlify Functions.

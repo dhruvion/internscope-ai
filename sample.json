@@ -1,0 +1,249 @@
+[
+  {
+    "id": "example0",
+    "title": "ML Engineering Intern",
+    "company": "Cobalt Orchard",
+    "mode": "Remote",
+    "city": "India",
+    "pay": [
+      18000,
+      18000
+    ],
+    "skills": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "SQL"
+    ],
+    "work": "Train a classifier on support requests and evaluate precision on a held-out set.",
+    "criteria": "Open to undergraduate students",
+    "restricted": false,
+    "paid": true
+  },
+  {
+    "id": "example1",
+    "title": "Data Analyst Intern",
+    "company": "Linen Orbit",
+    "mode": "Hybrid",
+    "city": "Pune",
+    "pay": [
+      15000,
+      15000
+    ],
+    "skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Tableau"
+    ],
+    "work": "Build a dashboard to explain changes in retention.",
+    "criteria": "Open to undergraduate students",
+    "restricted": false,
+    "paid": true
+  },
+  {
+    "id": "example2",
+    "title": "Frontend Engineering Intern",
+    "company": "Cinder Kite",
+    "mode": "Remote",
+    "city": "India",
+    "pay": [
+      16000,
+      16000
+    ],
+    "skills": [
+      "JavaScript",
+      "CSS",
+      "React",
+      "HTML"
+    ],
+    "work": "Build accessible search filters for a product catalog.",
+    "criteria": "Open to undergraduate students",
+    "restricted": false,
+    "paid": true
+  },
+  {
+    "id": "example3",
+    "title": "NLP Research Intern",
+    "company": "Quiet Delta",
+    "mode": "On-site",
+    "city": "Bengaluru",
+    "pay": [
+      24000,
+      24000
+    ],
+    "skills": [
+      "Python",
+      "NLP",
+      "PyTorch",
+      "Transformers"
+    ],
+    "work": "Compare text embeddings on a multilingual search benchmark.",
+    "criteria": "Final year required",
+    "restricted": true,
+    "paid": true
+  },
+  {
+    "id": "example4",
+    "title": "Product Design Intern",
+    "company": "Ochre Loom",
+    "mode": "Remote",
+    "city": "India",
+    "pay": [
+      12000,
+      12000
+    ],
+    "skills": [
+      "Figma",
+      "Prototyping",
+      "Research"
+    ],
+    "work": "Interview customers and prototype a new checkout.",
+    "criteria": "Open to undergraduate students",
+    "restricted": false,
+    "paid": true
+  },
+  {
+    "id": "example5",
+    "title": "Backend Engineering Intern",
+    "company": "Circuit Finch",
+    "mode": "Hybrid",
+    "city": "Noida",
+    "pay": [
+      19000,
+      19000
+    ],
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker"
+    ],
+    "work": "Design an API and database for a shared calendar.",
+    "criteria": "Open to undergraduate students",
+    "restricted": false,
+    "paid": true
+  },
+  {
+    "id": "example6",
+    "title": "Computer Vision Intern",
+    "company": "Prism Fern",
+    "mode": "On-site",
+    "city": "Chennai",
+    "pay": [
+      22000,
+      22000
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "OpenCV",
+      "NumPy"
+    ],
+    "work": "Evaluate image classification on a noisy dataset.",
+    "criteria": "Open to undergraduate students",
+    "restricted": false,
+    "paid": true
+  },
+  {
+    "id": "example7",
+    "title": "Analytics Engineering Intern",
+    "company": "Juniper Pixel",
+    "mode": "Remote",
+    "city": "India",
+    "pay": [
+      17000,
+      17000
+    ],
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "Git"
+    ],
+    "work": "Automate data quality checks for reporting pipelines.",
+    "criteria": "Open to undergraduate students",
+    "restricted": false,
+    "paid": true
+  },
+  {
+    "id": "example8",
+    "title": "UX Research Intern",
+    "company": "Ochre Loom",
+    "mode": "Hybrid",
+    "city": "Mumbai",
+    "pay": [
+      14000,
+      14000
+    ],
+    "skills": [
+      "Research",
+      "Figma",
+      "Interviews"
+    ],
+    "work": "Test a prototype and present usability findings.",
+    "criteria": "Open to undergraduate students",
+    "restricted": false,
+    "paid": true
+  },
+  {
+    "id": "example9",
+    "title": "Web Development Intern",
+    "company": "Tidal Loom",
+    "mode": "On-site",
+    "city": "Delhi",
+    "pay": [
+      11000,
+      11000
+    ],
+    "skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Git"
+    ],
+    "work": "Build a responsive landing page and test browser compatibility.",
+    "criteria": "Open to undergraduate students",
+    "restricted": false,
+    "paid": true
+  },
+  {
+    "id": "example10",
+    "title": "Data Science Intern",
+    "company": "Cobalt Orchard",
+    "mode": "Remote",
+    "city": "India",
+    "pay": null,
+    "skills": [
+      "Python",
+      "NumPy",
+      "Statistics",
+      "Pandas"
+    ],
+    "work": "Compare regression models and explain forecasting errors.",
+    "criteria": "Open to undergraduate students",
+    "restricted": false,
+    "paid": true
+  },
+  {
+    "id": "example11",
+    "title": "Full Stack Intern",
+    "company": "Circuit Finch",
+    "mode": "Hybrid",
+    "city": "Noida",
+    "pay": [
+      20000,
+      20000
+    ],
+    "skills": [
+      "React",
+      "JavaScript",
+      "SQL",
+      "APIs"
+    ],
+    "work": "Develop a task board with authentication and filters.",
+    "criteria": "Open to undergraduate students",
+    "restricted": false,
+    "paid": true
+  }
+]

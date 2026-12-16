@@ -2,7 +2,7 @@
 
 [Open Recruiter Mode](https://internscope-ai.netlify.app/#recruiter) · [Find internships](https://internscope-ai.netlify.app/#matches) · [Try the demo](https://internscope-ai.netlify.app/#demo) · [Watch the 24-second walkthrough](docs/walkthrough.mp4) · [Market view](docs/market.jpg)
 
-Compare a résumé with internships, inspect the evidence behind each score and explore skill demand. Find Internships shows a manually reviewed list of employer postings. Click a title or View details, then Apply Now to complete the form on the employer’s website. No résumé is forwarded. Confirm availability and terms on the linked site. The separate demo and Market view use fictional listings.
+Compare a résumé with internships, inspect the evidence behind each score and explore skill demand. Find Internships shows a daily feed of paid employer postings. Click a title or View details, then Apply Now to complete the form on the employer’s website. No résumé is forwarded. Confirm availability and terms on the linked site. The separate demo and Market view use fictional listings.
 
 ![The sample profile ranked against fictional internships](docs/matches.jpg)
 
@@ -98,3 +98,9 @@ Import the existing GitHub repository on Netlify and select the main branch. The
 The Netlify Function serves the same fictional catalog, health check, ranking and stipend results as the local Python API. It uses the exported scikit-learn model for inference. Training, SQLite and FastAPI remain local. The résumé UI works in the browser and never posts documents to the API.
 
 Open [the live health check](https://internscope-ai.netlify.app/health) to verify that all 12 roles are available. Open `/#recruiter` for the walkthrough. The public API accepts fictional examples only. The local static preview does not start Netlify Functions.
+
+## Public feed
+
+The scheduled review runs separately from the site. It writes reviewed public job data to `web/openings.json` on main. No account, résumé, alert recipient or tracker information belongs in this file. Visitors fetch the public JSON on load and periodically while the tab is open. The page can use a saved snapshot during an outage. Confirmed closures are removed on refresh. Deadlines are inclusive in India and listings expire seven days after verification even without a deadline. The demo is separate.
+
+Each entry has a stable lowercase slug id, company, title, direct HTTPS url, mode, city, skills array, work, criteria, term, paid (true), pay (monthly INR range or null), checked and deadline (ISO dates, deadline nullable). The envelope contains updated (ISO date in India) and jobs. Review applications directly on the employer site. Run npm test before publishing changes.

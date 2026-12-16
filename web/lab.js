@@ -1,4 +1,4 @@
-import {openings,directory} from './openings.js'
+import {openings,directory,refresh,summary} from './openings.js'
 import {application,setupPosts} from './post.js'
 import {samples} from './data.js'
 const examples=unique(samples)
@@ -72,7 +72,7 @@ function draw(){
  $('#note').textContent=tab==='demo'?'Fictional roles only.':'Apply directly with the employer. Nothing is submitted here.'
  result.className=matcher?'':'wide'
  $('#title').textContent={demo:'Sample matches',matches:'Find internships',market:'Market overview',risk:'Check a listing',saved:'Application tracker'}[tab]
- $('#sub').textContent={matches:'Open a role for details or use Apply Now to visit the employer. Listings checked 16 Dec 2026.',demo:'Fictional roles for practice. Switch to Find Internships to apply.',market:'Market analysis of fictional examples only.',risk:'Check text and links locally for common warning signs.',saved:'Stages are saved on this browser only. Changing a stage does not submit an application.'}[tab]
+ $('#sub').textContent={matches:summary(),demo:'Fictional roles for practice. Switch to Find Internships to apply.',market:'Market analysis of fictional examples only.',risk:'Check text and links locally for common warning signs.',saved:'Stages are saved on this browser only. Changing a stage does not submit an application.'}[tab]
  if(tab==='recruiter'){
    $('#title').textContent='Inside Internscope'
    $('#sub').textContent='Dhruv · B.Tech AI/ML · Internship discovery and recommendation'
@@ -83,6 +83,7 @@ function draw(){
  result.innerHTML=`<div class="box"><label for="ad">Listing text</label><textarea id="ad">Pay a registration fee of ₹500 for guaranteed selection.</textarea><label for="url">Employer URL</label><input id="url" value="https://example.org/jobs"><button class="primary" id="check">Check warning signs</button><div role="status" id="warnings"></div></div>`
  $('#check').onclick=()=>{const flags=risks($('#ad').value,$('#url').value);$('#warnings').innerHTML=flags.map(f=>'<p class="warn">'+f+'</p>').join('')+'<p>Rule-based check only. Verify the employer independently even if no warnings appear.</p>'};return
  }
+ if(!jobs.some(j=>j.mode===filter))filter='All modes'
  const rows=ranked.filter(({j})=>tab==='saved'?saved[j.id]:filter==='All modes'||j.mode===filter)
  result.innerHTML=`<div class="row"><h2>${rows.length} ${tab==='saved'?'tracked':'ranked'} ${rows.length===1?'role':'roles'}</h2>${matcher?'<select id="filter" aria-label="Work mode">'+['All modes',...new Set(jobs.map(j=>j.mode))].map(s=>'<option '+(s===filter?'selected':'')+'>'+esc(s)+'</option>').join('')+'</select>':''}</div>`+(rows.map(card).join('')||(tab==='saved'?'<p>Choose a stage on a match to track it here.</p>':'<p>No current matches. <a href="'+directory+'" target="_blank" rel="noopener noreferrer">Check the employer’s internship board</a></p>'))
  if($('#filter'))$('#filter').onchange=e=>{filter=e.target.value;draw()}
@@ -109,3 +110,30 @@ $('#reset').onclick=()=>{filter='All modes';$('#sample').selectedIndex=0;$('#sam
 $('#file').onchange=async e=>{try{note('Reading file…');const t=await readFile(e.target.files[0]);$('#cv').value=t.slice(0,40000);$('#sample').selectedIndex=3;compute();if(innerWidth<821)result.scrollIntoView();note(t.length>40000?'Using the first 40,000 characters.':'')}catch{note('Could not read this file. Use a text PDF up to 12 pages or paste your text.')}finally{e.target.value=''}}
 $('#cv').value=profiles[0]
 route()
+
+let lastSync=0
+async function syncListings(){
+ if(Date.now()-lastSync<60000)return
+ lastSync=Date.now()
+ await refresh()
+ if(tab==='matches'||tab==='saved'){
+  if(tab==='matches')$('#sub').textContent=summary()
+  if(JSON.stringify(jobs)===JSON.stringify(openings()))return
+  document.querySelector('dialog.post')?.close()
+  updateRanking()
+  draw()
+ }
+}
+syncListings()
+setInterval(()=>{if(!document.hidden)syncListings()},3600000)
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncListings()})
+document.addEventListener('click',event=>{
+ const link=event.target.closest('a.apply')
+ if(link&&!openings().some(j=>new URL(j.url).href===link.href)){
+  event.preventDefault()
+  document.querySelector('dialog.post')?.close()
+  updateRanking()
+  draw()
+  note('This role is no longer verified as open.')
+ }
+},true)

@@ -1,0 +1,301 @@
+{
+  "updated": "2026-12-16",
+  "jobs": [
+    {
+      "id": "akshora-frontend-development-202612",
+      "title": "Frontend Development Intern",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Git"
+      ],
+      "work": "Build responsive web pages and connect reusable interface components to application data.",
+      "url": "https://akshoraailabs.com/careers/internships/frontend-development-intern",
+      "company": "Akshora AI Labs",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-16",
+      "deadline": "2027-02-13",
+      "term": "3 or 6 months",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+    },
+    {
+      "id": "akshora-react-js-202612",
+      "title": "React.js Developer Intern",
+      "skills": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "work": "Implement interactive interfaces with React and maintain reusable components.",
+      "url": "https://akshoraailabs.com/careers/internships/react-js-intern",
+      "company": "Akshora AI Labs",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-16",
+      "deadline": "2027-02-13",
+      "term": "3 or 6 months",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+    },
+    {
+      "id": "akshora-next-js-202612",
+      "title": "Next.js Frontend Intern",
+      "skills": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Git"
+      ],
+      "work": "Develop web interfaces using Next.js and TypeScript.",
+      "url": "https://akshoraailabs.com/careers/internships/next-js-intern",
+      "company": "Akshora AI Labs",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-16",
+      "deadline": "2027-02-13",
+      "term": "3 or 6 months",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+    },
+    {
+      "id": "akshora-full-stack-202612",
+      "title": "Full-Stack Development Intern",
+      "skills": [
+        "React",
+        "Node.js",
+        "Databases",
+        "Git"
+      ],
+      "work": "Connect a web interface to backend APIs, design database tables and deploy features.",
+      "url": "https://akshoraailabs.com/careers/internships/full-stack-intern",
+      "company": "Akshora AI Labs",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-16",
+      "deadline": "2027-02-13",
+      "term": "3 or 6 months",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+    },
+    {
+      "id": "akshora-python-fastapi-202612",
+      "title": "Python / FastAPI Backend Intern",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Git"
+      ],
+      "work": "Work on Python API endpoints and SQL-backed services.",
+      "url": "https://akshoraailabs.com/careers/internships/python-fastapi-intern",
+      "company": "Akshora AI Labs",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-16",
+      "deadline": "2027-02-13",
+      "term": "3 or 6 months",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+    },
+    {
+      "id": "akshora-ai-ml-202612",
+      "title": "AI / Machine Learning Intern",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn"
+      ],
+      "work": "Use Python to prepare data and evaluate machine learning models.",
+      "url": "https://akshoraailabs.com/careers/internships/ai-ml-intern",
+      "company": "Akshora AI Labs",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-16",
+      "deadline": "2027-02-13",
+      "term": "3 or 6 months",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+    },
+    {
+      "id": "akshora-computer-vision-202612",
+      "title": "Computer Vision Intern",
+      "skills": [
+        "Python",
+        "OpenCV",
+        "Image Processing",
+        "Git"
+      ],
+      "work": "Work with images and video on object tracking and text recognition.",
+      "url": "https://akshoraailabs.com/careers/internships/computer-vision-intern",
+      "company": "Akshora AI Labs",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-16",
+      "deadline": "2027-02-13",
+      "term": "3 or 6 months",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+    },
+    {
+      "paid": true,
+      "pay": null,
+      "deadline": null,
+      "checked": "2026-12-16",
+      "term": "3–6 months",
+      "id": "inferova-ai-ml",
+      "company": "Inferova Technologies",
+      "title": "AI/ML Engineer Intern",
+      "url": "https://inferova.com/careers-ai-ml",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "Transformers",
+        "Computer Vision",
+        "NLP"
+      ],
+      "work": "Train and deploy models for documents, voice and retrieval.",
+      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer."
+    },
+    {
+      "paid": true,
+      "pay": null,
+      "deadline": null,
+      "checked": "2026-12-16",
+      "term": "3–6 months",
+      "id": "inferova-fullstack",
+      "company": "Inferova Technologies",
+      "title": "Full-Stack Developer Intern",
+      "url": "https://inferova.com/careers-fullstack",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "React",
+        "Node.js",
+        "TypeScript",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "work": "Build dashboards and services for an enterprise AI platform.",
+      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer."
+    },
+    {
+      "paid": true,
+      "pay": null,
+      "deadline": null,
+      "checked": "2026-12-16",
+      "term": "3–6 months",
+      "id": "inferova-bd-sales",
+      "company": "Inferova Technologies",
+      "title": "Business Development & Sales Intern",
+      "url": "https://inferova.com/careers-bd-sales",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "B2B Sales",
+        "CRM",
+        "Market Research"
+      ],
+      "work": "Research potential customers and support sales calls and partnerships.",
+      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer."
+    },
+    {
+      "paid": true,
+      "pay": null,
+      "deadline": null,
+      "checked": "2026-12-16",
+      "term": "3–6 months",
+      "id": "inferova-product-growth",
+      "company": "Inferova Technologies",
+      "title": "Product & Growth Intern",
+      "url": "https://inferova.com/careers-product-growth",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Analytics",
+        "User Research",
+        "SEO",
+        "Content"
+      ],
+      "work": "Study conversion funnels and test ways to improve adoption.",
+      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer."
+    },
+    {
+      "paid": true,
+      "pay": null,
+      "deadline": null,
+      "checked": "2026-12-16",
+      "term": "3–6 months",
+      "id": "inferova-founders-office",
+      "company": "Inferova Technologies",
+      "title": "Founder’s Office Intern",
+      "url": "https://inferova.com/careers-founders-office",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Strategy",
+        "Operations",
+        "Research"
+      ],
+      "work": "Help with customer onboarding, investor materials and market research.",
+      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer."
+    },
+    {
+      "paid": true,
+      "pay": null,
+      "deadline": null,
+      "checked": "2026-12-16",
+      "term": "3–6 months",
+      "id": "valura-836918cc",
+      "company": "Valura.AI",
+      "title": "AI Engineering Intern (Python)",
+      "url": "https://careers.valura.ai/836918cc-4b0f-4207-b364-e277600fd43f",
+      "mode": "Remote or on-site",
+      "city": "Chennai, Gandhinagar",
+      "skills": [
+        "Python",
+        "AI",
+        "APIs"
+      ],
+      "work": "Develop Python agents for research and customer support.",
+      "criteria": "Strong Python required. Full-time preferred. Confirm availability and remote arrangement."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "jobs": [
     {
       "id": "akshora-frontend-development-202612",
@@ -21,7 +21,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "deadline": "2027-02-13",
       "term": "3 or 6 months",
       "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
@@ -46,7 +46,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "deadline": "2027-02-13",
       "term": "3 or 6 months",
       "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
@@ -71,7 +71,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "deadline": "2027-02-13",
       "term": "3 or 6 months",
       "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
@@ -95,7 +95,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "deadline": "2027-02-13",
       "term": "3 or 6 months",
       "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
@@ -119,7 +119,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "deadline": "2027-02-13",
       "term": "3 or 6 months",
       "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
@@ -143,7 +143,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "deadline": "2027-02-13",
       "term": "3 or 6 months",
       "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
@@ -167,7 +167,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "deadline": "2027-02-13",
       "term": "3 or 6 months",
       "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
@@ -176,7 +176,7 @@
       "paid": true,
       "pay": null,
       "deadline": null,
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "term": "3–6 months",
       "id": "inferova-ai-ml",
       "company": "Inferova Technologies",
@@ -198,7 +198,7 @@
       "paid": true,
       "pay": null,
       "deadline": null,
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "term": "3–6 months",
       "id": "inferova-fullstack",
       "company": "Inferova Technologies",
@@ -220,7 +220,7 @@
       "paid": true,
       "pay": null,
       "deadline": null,
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "term": "3–6 months",
       "id": "inferova-bd-sales",
       "company": "Inferova Technologies",
@@ -240,7 +240,7 @@
       "paid": true,
       "pay": null,
       "deadline": null,
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "term": "3–6 months",
       "id": "inferova-product-growth",
       "company": "Inferova Technologies",
@@ -261,7 +261,7 @@
       "paid": true,
       "pay": null,
       "deadline": null,
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "term": "3–6 months",
       "id": "inferova-founders-office",
       "company": "Inferova Technologies",
@@ -281,7 +281,7 @@
       "paid": true,
       "pay": null,
       "deadline": null,
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "term": "3–6 months",
       "id": "valura-836918cc",
       "company": "Valura.AI",
@@ -296,6 +296,127 @@
       ],
       "work": "Develop Python agents for research and customer support.",
       "criteria": "Strong Python required. Full-time preferred. Confirm availability and remote arrangement."
+    },
+    {
+      "id": "akshora-rag-202612",
+      "title": "RAG (Retrieval-Augmented Generation) Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/rag-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "skills": [
+        "Python",
+        "LLMs",
+        "Vector databases",
+        "Git"
+      ],
+      "work": "Build retrieval pipelines, evaluate grounded answers and contribute tested RAG features in production sprints.",
+      "criteria": "Students and freshers, including B.Tech students, may apply; basic Python and project evidence are expected.",
+      "term": "3 or 6 months",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-18",
+      "deadline": "2027-02-13"
+    },
+    {
+      "id": "akshora-devops-cloud-202612",
+      "title": "DevOps / Cloud Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/devops-cloud-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "skills": [
+        "Linux",
+        "Docker",
+        "Networking",
+        "Git"
+      ],
+      "work": "Support deployment workflows, containers, networking and production engineering tasks in short development sprints.",
+      "criteria": "Students and freshers may apply; basic Linux knowledge and practical project work are expected.",
+      "term": "3 or 6 months",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-18",
+      "deadline": "2027-02-13"
+    },
+    {
+      "id": "didc-ai-innovation-intern",
+      "title": "AI & Innovation Internship",
+      "company": "Deccan India Development Corporation",
+      "url": "https://www.didc.in/career.php",
+      "mode": "Hybrid",
+      "city": "Pune",
+      "skills": [
+        "Python",
+        "Machine learning",
+        "Pandas",
+        "NumPy",
+        "SQL",
+        "Git"
+      ],
+      "work": "Prepare data, build and evaluate AI or machine-learning prototypes and document reproducible results.",
+      "criteria": "Open to freshers and current or recent UG/PG students in computing, AI, data science, mathematics, statistics or related fields.",
+      "term": "Minimum 6 months",
+      "paid": true,
+      "pay": [
+        12000,
+        12000
+      ],
+      "checked": "2026-12-18",
+      "deadline": null
+    },
+    {
+      "id": "lanmea-ai-software-engineering-intern",
+      "title": "AI & Software Engineering Intern",
+      "company": "Lanmea",
+      "url": "https://www.lanmea.com/careers/ai-software-engineering-intern",
+      "mode": "On-site",
+      "city": "Bengaluru",
+      "skills": [
+        "Full-stack development",
+        "Data pipelines",
+        "LLMs",
+        "RAG",
+        "AI agents"
+      ],
+      "work": "Build internal tools, data systems and AI-assisted workflows and ship them into live environments.",
+      "criteria": "Requires final-year study or a recently completed degree in computer science, engineering, data science or a related field.",
+      "term": "2–4 months",
+      "paid": true,
+      "pay": [
+        30000,
+        30000
+      ],
+      "checked": "2026-12-18",
+      "deadline": null
+    },
+    {
+      "id": "ampliflow-growth-outreach-intern",
+      "title": "Growth & Outreach Intern",
+      "company": "Ampliflow",
+      "url": "https://ampliflow.in/careers/growth-outreach-intern",
+      "mode": "Remote option or hybrid",
+      "city": "Bengaluru",
+      "skills": [
+        "Lead research",
+        "LinkedIn outreach",
+        "Campaign analytics",
+        "Copywriting",
+        "AI tools"
+      ],
+      "work": "Build lead lists, run outreach campaigns, test copy and report on replies and meetings.",
+      "criteria": "No degree or prior-experience requirement is stated; prior outreach, CRM or AI-tool familiarity is helpful.",
+      "term": "2 months",
+      "paid": true,
+      "pay": null,
+      "checked": "2026-12-18",
+      "deadline": null
     }
   ]
 }

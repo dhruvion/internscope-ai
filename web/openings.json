@@ -417,6 +417,141 @@
       "pay": null,
       "checked": "2026-12-19",
       "deadline": null
+    },
+    {
+      "id": "tendworks-ai-ml-developer-intern-202612",
+      "title": "AI/ML Developer Intern",
+      "company": "TendWorks",
+      "url": "https://tendworks.com/job-detail?id=job-001",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "AI"
+      ],
+      "work": "Build and support AI/ML applications.",
+      "criteria": "Current or recent CS, Data Science or related students and graduates; other academic rules not stated.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": null,
+      "checked": "2026-12-19",
+      "deadline": null
+    },
+    {
+      "id": "usr-apps-remote-intern-202612",
+      "title": "USR Apps Remote Internship",
+      "company": "USR INFOTECH",
+      "url": "https://www.usrinfo.tech/careers/",
+      "mode": "Remote",
+      "city": "Bengaluru",
+      "skills": [
+        "App testing",
+        "Product review",
+        "Communication"
+      ],
+      "work": "Review and test USR apps remotely.",
+      "criteria": "Students and freshers; solo applicants or college teams; other academic rules not stated.",
+      "term": "3 months",
+      "paid": true,
+      "pay": [
+        15000,
+        15000
+      ],
+      "checked": "2026-12-19",
+      "deadline": null
+    },
+    {
+      "id": "predikt-software-engineering-intern-202612",
+      "title": "Software Engineering Intern",
+      "company": "Predikt Analytics",
+      "url": "https://predikt.in/careers/software-engineering-intern/",
+      "mode": "Remote or hybrid",
+      "city": "India",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "Web development"
+      ],
+      "work": "Build and improve software products with the engineering team.",
+      "criteria": "Students or recent graduates; other academic rules not stated.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        15000,
+        25000
+      ],
+      "checked": "2026-12-19",
+      "deadline": null
+    },
+    {
+      "id": "aura-triangle-digital-marketing-intern-202612",
+      "title": "Digital Marketing Intern",
+      "company": "Aura Triangle",
+      "url": "https://auratriangle.com/careers/digital-marketing-intern",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Digital marketing",
+        "Content",
+        "Analytics"
+      ],
+      "work": "Support digital campaigns, content and performance tracking.",
+      "criteria": "Students, recent graduates and career switchers with 0–6 months experience.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        5000,
+        8500
+      ],
+      "checked": "2026-12-19",
+      "deadline": "2027-02-28"
+    },
+    {
+      "id": "aura-triangle-seo-intern-202612",
+      "title": "SEO Intern",
+      "company": "Aura Triangle",
+      "url": "https://auratriangle.com/careers/seo-intern",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "SEO",
+        "Keyword research",
+        "Analytics"
+      ],
+      "work": "Support on-page and off-page SEO work.",
+      "criteria": "Students, recent graduates and career switchers with 0–6 months experience.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        5000,
+        8000
+      ],
+      "checked": "2026-12-19",
+      "deadline": "2027-02-28"
+    },
+    {
+      "id": "aura-triangle-link-building-intern-202612",
+      "title": "Link Building Intern",
+      "company": "Aura Triangle",
+      "url": "https://auratriangle.com/careers/link-building-intern",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Link building",
+        "SEO",
+        "Outreach"
+      ],
+      "work": "Research and execute ethical link-building campaigns.",
+      "criteria": "Student or early-career eligibility details beyond the listing are not stated.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        5000,
+        10000
+      ],
+      "checked": "2026-12-19",
+      "deadline": "2027-03-05"
     }
   ]
 }

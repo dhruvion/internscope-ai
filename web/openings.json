@@ -552,6 +552,52 @@
       ],
       "checked": "2026-12-20",
       "deadline": "2027-03-05"
+    },
+    {
+      "id": "aiquest-ai-engineering-intern-202612",
+      "title": "Paid AI Engineering Intern – Agentic & Generative AI",
+      "company": "AIQuest",
+      "url": "https://www.aiquest.in/careers/ai-intern",
+      "mode": "Remote option or hybrid",
+      "city": "Delhi NCR",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "RAG",
+        "LangGraph",
+        "AWS"
+      ],
+      "work": "Build and deploy agentic and generative AI systems, including voice agents, retrieval workflows and document automation.",
+      "criteria": "Final-year (4th-year) CS students whose classes are complete, or recent graduates, with full-time availability; third-year students are not currently eligible.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": null,
+      "checked": "2026-12-20",
+      "deadline": null
+    },
+    {
+      "id": "alehar-ai-software-engineering-intern-202612",
+      "title": "Intern – AI & Software Engineering",
+      "company": "Alehar",
+      "url": "https://www.alehar.com/about/careers/tech-intern",
+      "mode": "Not specified",
+      "city": "Bengaluru",
+      "skills": [
+        "AI",
+        "Software engineering",
+        "Data",
+        "Full-stack development"
+      ],
+      "work": "Build software, data and AI-enabled tools with the technology team.",
+      "criteria": "Current or pursuing bachelor's or master's degree in computer science, information systems, engineering, data science or a related field, or equivalent experience.",
+      "term": "2–4 months",
+      "paid": true,
+      "pay": [
+        30000,
+        30000
+      ],
+      "checked": "2026-12-20",
+      "deadline": null
     }
   ]
 }

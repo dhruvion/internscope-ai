@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "jobs": [
     {
       "id": "akshora-frontend-development-202612",
@@ -598,6 +598,156 @@
       ],
       "checked": "2026-12-20",
       "deadline": null
+    },
+    {
+      "id": "bharat-academix-ai-ml-full-stack-202612",
+      "title": "AI/ML & Full Stack Engineer Intern",
+      "company": "Bharat Academix",
+      "url": "https://www.bharatacademix.com/internships/ai-ml-full-stack-engineer",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Python",
+        "Machine learning",
+        "React",
+        "TypeScript",
+        "FastAPI"
+      ],
+      "work": "Build full-stack modules with Python AI backends, train models and contribute APIs, reviews and technical documentation.",
+      "criteria": "Students in the 2nd–4th year of a bachelor's or master's degree in computer science, AI, IT or electronics may apply; no Class 12 rule is stated.",
+      "term": "2–6 months",
+      "paid": true,
+      "pay": [
+        18000,
+        28000
+      ],
+      "checked": "2026-12-21",
+      "deadline": "2026-12-31"
+    },
+    {
+      "id": "bharat-academix-ai-ml-research-202612",
+      "title": "AI/ML Research Intern – LLMs & Vision",
+      "company": "Bharat Academix",
+      "url": "https://www.bharatacademix.com/internships/ai-ml-research-intern-llms-vision",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "Transformers",
+        "RAG",
+        "Computer vision"
+      ],
+      "work": "Develop retrieval pipelines, fine-tune language models and evaluate computer-vision research prototypes.",
+      "criteria": "Pursuing or completed B.Tech, M.Tech or MCA in computer science, AI or data science; strong Python, deep-learning and mathematics knowledge expected.",
+      "term": "2–6 months",
+      "paid": true,
+      "pay": [
+        18000,
+        30000
+      ],
+      "checked": "2026-12-21",
+      "deadline": "2026-12-31"
+    },
+    {
+      "id": "bharat-academix-data-science-ml-202612",
+      "title": "Data Science & Machine Learning Intern",
+      "company": "Bharat Academix",
+      "url": "https://www.bharatacademix.com/internships/data-science-machine-learning-internship",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "SQL",
+        "Power BI"
+      ],
+      "work": "Clean and analyse datasets, engineer features, train models and build data dashboards.",
+      "criteria": "Enrolled B.Tech, M.Tech or M.Sc student in data science, statistics, mathematics or computer science; proficiency in Python and SQL expected.",
+      "term": "3–6 months",
+      "paid": true,
+      "pay": [
+        16000,
+        26000
+      ],
+      "checked": "2026-12-21",
+      "deadline": "2026-12-31"
+    },
+    {
+      "id": "bharat-academix-software-developer-202612",
+      "title": "Software Developer Intern",
+      "company": "Bharat Academix",
+      "url": "https://www.bharatacademix.com/internships/software-developer-internship",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "JavaScript",
+        "Python",
+        "React",
+        "SQL",
+        "Git"
+      ],
+      "work": "Implement interface components and APIs, write tests, debug issues and support database-backed services.",
+      "criteria": "Current student or recent graduate in computer science, IT or a related engineering branch; core programming and basic web-development knowledge expected.",
+      "term": "3–6 months",
+      "paid": true,
+      "pay": [
+        15000,
+        25000
+      ],
+      "checked": "2026-12-21",
+      "deadline": "2026-12-31"
+    },
+    {
+      "id": "bharat-academix-digital-marketing-202612",
+      "title": "Digital Marketing Intern",
+      "company": "Bharat Academix",
+      "url": "https://www.bharatacademix.com/internships/digital-marketing-internship",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "SEO",
+        "Content marketing",
+        "Social media",
+        "Google Analytics",
+        "Canva"
+      ],
+      "work": "Support SEO, educational content, social campaigns and performance reporting.",
+      "criteria": "Undergraduate student in business, marketing, communications, English or engineering; relevant writing and analytics familiarity expected.",
+      "term": "3 months",
+      "paid": true,
+      "pay": [
+        10000,
+        18000
+      ],
+      "checked": "2026-12-21",
+      "deadline": "2026-12-31"
+    },
+    {
+      "id": "bharat-academix-academic-outreach-202612",
+      "title": "Academic Partnerships & University Outreach Intern",
+      "company": "Bharat Academix",
+      "url": "https://www.bharatacademix.com/internships/academic-partnerships-university-outreach-intern",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Partnership research",
+        "Business communication",
+        "CRM",
+        "Event coordination"
+      ],
+      "work": "Research academic partners, draft proposals, coordinate college events and maintain outreach records.",
+      "criteria": "Pursuing or completed degree in business, communications, public relations or engineering; strong English and Hindi communication expected.",
+      "term": "2–6 months",
+      "paid": true,
+      "pay": [
+        12000,
+        20000
+      ],
+      "checked": "2026-12-21",
+      "deadline": "2026-12-31"
     }
   ]
 }

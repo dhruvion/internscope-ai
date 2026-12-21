@@ -748,6 +748,74 @@
       ],
       "checked": "2026-12-21",
       "deadline": "2026-12-31"
+    },
+    {
+      "id": "supergig-business-development-intern-202612",
+      "title": "Business Development Intern",
+      "company": "SuperGig",
+      "url": "https://www.supergig.co/careers/field-sales-intern-factories",
+      "mode": "On-site",
+      "city": "Bengaluru",
+      "skills": [
+        "B2B sales",
+        "CRM",
+        "Excel",
+        "Communication"
+      ],
+      "work": "Visit industrial businesses, understand staffing needs and maintain follow-up records.",
+      "criteria": "Final-year students, recent graduates and freshers with any degree or diploma; full-time Bengaluru availability required. Skills matter more than marks.",
+      "term": "3–6 months",
+      "paid": true,
+      "pay": null,
+      "checked": "2026-12-21",
+      "deadline": "2027-01-31"
+    },
+    {
+      "id": "supergig-operations-intern-202612",
+      "title": "Operations Intern",
+      "company": "SuperGig",
+      "url": "https://www.supergig.co/careers/partner-operations-intern",
+      "mode": "On-site",
+      "city": "Bengaluru",
+      "skills": [
+        "Operations",
+        "Google Sheets",
+        "Excel",
+        "Communication"
+      ],
+      "work": "Onboard workers, schedule shifts, confirm attendance and maintain operational records.",
+      "criteria": "Final-year students, recent graduates and freshers with any degree or diploma; full-time Bengaluru availability required. Skills matter more than marks.",
+      "term": "3–6 months",
+      "paid": true,
+      "pay": null,
+      "checked": "2026-12-21",
+      "deadline": "2027-01-31"
+    },
+    {
+      "id": "mhtechin-forward-deployed-engineer-intern-202612",
+      "title": "Forward Deployed Engineer Intern",
+      "company": "MHTECHIN",
+      "url": "https://careers.mhtechin.com/index.php/jobs/forward-deployed-engineer-intern/",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Programming",
+        "APIs",
+        "Python",
+        "JavaScript",
+        "SQL",
+        "Git"
+      ],
+      "work": "Support software deployments, API integrations, debugging, documentation and AI-tool exploration.",
+      "criteria": "Restricted to students graduating in 2026 or 2027; computer science, IT, electronics or a related technical background is preferred.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        1000,
+        1000
+      ],
+      "checked": "2026-12-21",
+      "deadline": null
     }
   ]
 }

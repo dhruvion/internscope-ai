@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "jobs": [
     {
       "id": "akshora-frontend-development-202612",
@@ -815,6 +815,255 @@
         1000
       ],
       "checked": "2026-12-21",
+      "deadline": null
+    },
+    {
+      "id": "eightplabs-agentic-ai-intern-202612",
+      "title": "Agentic AI Intern",
+      "company": "Eightplabs",
+      "url": "https://www.eightplabs.com/careers/agentic-ai-intern/",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Python",
+        "LLM APIs",
+        "LangGraph",
+        "RAG",
+        "REST APIs",
+        "Git"
+      ],
+      "work": "Build Python tools and API connectors for AI agents, support RAG pipelines and write agent evaluation tests.",
+      "criteria": "College students and freshers pursuing or holding a CS, IT or related degree or diploma may apply; study year and Class 12 rules are not stated.",
+      "term": "3 months",
+      "paid": true,
+      "pay": [
+        4000,
+        10000
+      ],
+      "checked": "2026-12-22",
+      "deadline": null
+    },
+    {
+      "id": "palverse-influencer-marketing-intern-202612",
+      "title": "Influencer Marketing Intern",
+      "company": "Palverse Media",
+      "url": "https://palversemedia.com/careers/influencer-marketing-intern",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Influencer research",
+        "Campaign coordination",
+        "Google Sheets",
+        "Instagram",
+        "YouTube"
+      ],
+      "work": "Research creators, coordinate campaign briefs and approvals, track content performance and maintain campaign sheets.",
+      "criteria": "Freshers are welcome; full-time availability for at least three months, English and Hindi communication, a laptop and stable internet are required.",
+      "term": "Minimum 3 months",
+      "paid": true,
+      "pay": null,
+      "checked": "2026-12-22",
+      "deadline": null
+    },
+    {
+      "id": "broadcastwell-marketing-content-intern-202612",
+      "title": "Marketing and Content Intern",
+      "company": "Broadcastwell",
+      "url": "https://broadcastwell.com/careers/marketing-and-content-intern",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Content writing",
+        "Editing",
+        "Fact checking",
+        "Source attribution",
+        "Accessibility"
+      ],
+      "work": "Draft content from approved research, verify facts and limitations and prepare accessible publishing assets.",
+      "criteria": "Adults legally eligible to work in India with strong written English may apply; appointment depends on completed lawyer, EOR and payroll review.",
+      "term": "12 weeks",
+      "paid": true,
+      "pay": [
+        25000,
+        25000
+      ],
+      "checked": "2026-12-22",
+      "deadline": "2026-12-31"
+    },
+    {
+      "id": "moonfire-digital-marketing-intern-202612",
+      "title": "Digital Marketing Intern – Mobile App Growth",
+      "company": "Moonfire",
+      "url": "https://ats.moonfiregroup.com/jobs/digital-marketing-intern-mobile-app-growth",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Digital marketing",
+        "Social media",
+        "Content creation",
+        "App store optimization",
+        "SEO"
+      ],
+      "work": "Create organic content, improve app-store listings, run community outreach and measure reach, clicks and installs.",
+      "criteria": "Students and freshers with no prior experience may apply; English or Hindi writing, social-platform familiarity and basic SEO are expected.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        15000,
+        15000
+      ],
+      "checked": "2026-12-22",
+      "deadline": null
+    },
+    {
+      "id": "krosz-web-development-intern-202612",
+      "title": "Web Development Intern",
+      "company": "Krosz",
+      "url": "https://krosz.com/jobs/questionnaire?track=web-development",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "React",
+        "Node.js",
+        "Express",
+        "Databases",
+        "APIs"
+      ],
+      "work": "Build web features across React frontends, Node.js and Express backends, databases and APIs.",
+      "criteria": "B.Tech, BCA and MCA students and freshers across India may apply; study year and Class 12 rules are not stated.",
+      "term": "6 months",
+      "paid": true,
+      "pay": [
+        8000,
+        8000
+      ],
+      "checked": "2026-12-22",
+      "deadline": null
+    },
+    {
+      "id": "krosz-technical-content-writer-intern-202612",
+      "title": "Technical Content Writer Intern",
+      "company": "Krosz",
+      "url": "https://krosz.com/jobs/questionnaire?track=content-writer",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Technical writing",
+        "Research",
+        "Web concepts",
+        "Editing",
+        "Communication"
+      ],
+      "work": "Write clear technical content about travel, visas, utilities, mobile apps and web development.",
+      "criteria": "A B.Tech, BCA or computer background is preferred; strong writers from other degrees may apply. Freshers and 2024 or 2025 pass-outs are welcome.",
+      "term": "3–6 months",
+      "paid": true,
+      "pay": [
+        8000,
+        8000
+      ],
+      "checked": "2026-12-22",
+      "deadline": null
+    },
+    {
+      "id": "krosz-qa-testing-intern-202612",
+      "title": "QA & Testing Intern",
+      "company": "Krosz",
+      "url": "https://krosz.com/jobs/questionnaire?track=qa-testing",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Manual testing",
+        "Playwright",
+        "Selenium",
+        "Appium",
+        "Bug reporting"
+      ],
+      "work": "Test web and mobile applications, write test cases and bug reports, automate flows and re-test fixes.",
+      "criteria": "Students, freshers and recent graduates across India may apply; degree, study-year and Class 12 rules are not stated.",
+      "term": "3–6 months",
+      "paid": true,
+      "pay": [
+        8000,
+        8000
+      ],
+      "checked": "2026-12-22",
+      "deadline": null
+    },
+    {
+      "id": "krosz-visa-ops-crm-intern-202612",
+      "title": "Visa Operations / CRM Intern",
+      "company": "Krosz",
+      "url": "https://krosz.com/jobs/freshers?track=Visa+Ops+%2F+CRM+Intern",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Document review",
+        "CRM",
+        "Customer communication",
+        "Operations",
+        "Attention to detail"
+      ],
+      "work": "Check visa documents, update CRM records and keep travellers informed.",
+      "criteria": "Students, freshers and recent graduates across India may apply; degree, study-year and Class 12 rules are not stated.",
+      "term": "6 months",
+      "paid": true,
+      "pay": [
+        8000,
+        8000
+      ],
+      "checked": "2026-12-22",
+      "deadline": null
+    },
+    {
+      "id": "baalvion-performance-internship-program-202612",
+      "title": "Performance-Based Internship Program",
+      "company": "Baalvion",
+      "url": "https://jobs.baalvion.com/careers/internship-program",
+      "mode": "Hybrid",
+      "city": null,
+      "skills": [
+        "Full-stack engineering",
+        "Cloud",
+        "Data science",
+        "Product management",
+        "UX/UI",
+        "Talent acquisition"
+      ],
+      "work": "Join a mentored specialization track, deliver a project, attend weekly reviews and receive monthly evaluations.",
+      "criteria": "Primarily for final-year students, recent graduates, career switchers and substantial open-source contributors; at least three on-site days per week are required.",
+      "term": "3–6 months",
+      "paid": true,
+      "pay": [
+        15000,
+        25000
+      ],
+      "checked": "2026-12-22",
+      "deadline": null
+    },
+    {
+      "id": "ampex-field-sales-marketing-intern-202612",
+      "title": "Field Sales & Marketing Intern",
+      "company": "Ampex Web",
+      "url": "https://ampexweb.com/careers",
+      "mode": "On-site",
+      "city": "Bengaluru",
+      "skills": [
+        "Field sales",
+        "Digital marketing",
+        "Lead follow-up",
+        "Kannada",
+        "Communication"
+      ],
+      "work": "Visit local businesses, explain digital services, book follow-ups and report daily leads.",
+      "criteria": "Freshers and recent graduates living near Bengaluru may apply; Kannada, a two-wheeler, valid licence and weekday 10 AM–6 PM availability are required.",
+      "term": "4 months",
+      "paid": true,
+      "pay": [
+        8000,
+        8000
+      ],
+      "checked": "2026-12-22",
       "deadline": null
     }
   ]

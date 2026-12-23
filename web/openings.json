@@ -1,9 +1,13 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "jobs": [
     {
       "id": "akshora-frontend-development-202612",
       "title": "Frontend Development Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/frontend-development-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
       "skills": [
         "HTML",
         "CSS",
@@ -12,23 +16,23 @@
         "Git"
       ],
       "work": "Build responsive web pages and connect reusable interface components to application data.",
-      "url": "https://akshoraailabs.com/careers/internships/frontend-development-intern",
-      "company": "Akshora AI Labs",
-      "mode": "Remote or on-site",
-      "city": "Noida",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation.",
+      "term": "3 or 6 months",
       "paid": true,
       "pay": [
         8000,
         18000
       ],
-      "checked": "2026-12-20",
-      "deadline": "2027-02-13",
-      "term": "3 or 6 months",
-      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+      "checked": "2026-12-23",
+      "deadline": "2027-02-13"
     },
     {
       "id": "akshora-react-js-202612",
       "title": "React.js Developer Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/react-js-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
       "skills": [
         "React",
         "JavaScript",
@@ -37,23 +41,23 @@
         "Git"
       ],
       "work": "Implement interactive interfaces with React and maintain reusable components.",
-      "url": "https://akshoraailabs.com/careers/internships/react-js-intern",
-      "company": "Akshora AI Labs",
-      "mode": "Remote or on-site",
-      "city": "Noida",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation.",
+      "term": "3 or 6 months",
       "paid": true,
       "pay": [
         8000,
         18000
       ],
-      "checked": "2026-12-20",
-      "deadline": "2027-02-13",
-      "term": "3 or 6 months",
-      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+      "checked": "2026-12-23",
+      "deadline": "2027-02-13"
     },
     {
       "id": "akshora-next-js-202612",
       "title": "Next.js Frontend Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/next-js-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
       "skills": [
         "Next.js",
         "React",
@@ -62,23 +66,23 @@
         "Git"
       ],
       "work": "Develop web interfaces using Next.js and TypeScript.",
-      "url": "https://akshoraailabs.com/careers/internships/next-js-intern",
-      "company": "Akshora AI Labs",
-      "mode": "Remote or on-site",
-      "city": "Noida",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation.",
+      "term": "3 or 6 months",
       "paid": true,
       "pay": [
         8000,
         18000
       ],
-      "checked": "2026-12-20",
-      "deadline": "2027-02-13",
-      "term": "3 or 6 months",
-      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+      "checked": "2026-12-23",
+      "deadline": "2027-02-13"
     },
     {
       "id": "akshora-full-stack-202612",
       "title": "Full-Stack Development Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/full-stack-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
       "skills": [
         "React",
         "Node.js",
@@ -86,23 +90,23 @@
         "Git"
       ],
       "work": "Connect a web interface to backend APIs, design database tables and deploy features.",
-      "url": "https://akshoraailabs.com/careers/internships/full-stack-intern",
-      "company": "Akshora AI Labs",
-      "mode": "Remote or on-site",
-      "city": "Noida",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation.",
+      "term": "3 or 6 months",
       "paid": true,
       "pay": [
         8000,
         18000
       ],
-      "checked": "2026-12-20",
-      "deadline": "2027-02-13",
-      "term": "3 or 6 months",
-      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+      "checked": "2026-12-23",
+      "deadline": "2027-02-13"
     },
     {
       "id": "akshora-python-fastapi-202612",
       "title": "Python / FastAPI Backend Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/python-fastapi-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
       "skills": [
         "Python",
         "FastAPI",
@@ -110,23 +114,23 @@
         "Git"
       ],
       "work": "Work on Python API endpoints and SQL-backed services.",
-      "url": "https://akshoraailabs.com/careers/internships/python-fastapi-intern",
-      "company": "Akshora AI Labs",
-      "mode": "Remote or on-site",
-      "city": "Noida",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation.",
+      "term": "3 or 6 months",
       "paid": true,
       "pay": [
         8000,
         18000
       ],
-      "checked": "2026-12-20",
-      "deadline": "2027-02-13",
-      "term": "3 or 6 months",
-      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+      "checked": "2026-12-23",
+      "deadline": "2027-02-13"
     },
     {
       "id": "akshora-ai-ml-202612",
       "title": "AI / Machine Learning Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/ai-ml-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
       "skills": [
         "Python",
         "Pandas",
@@ -134,23 +138,23 @@
         "Scikit-learn"
       ],
       "work": "Use Python to prepare data and evaluate machine learning models.",
-      "url": "https://akshoraailabs.com/careers/internships/ai-ml-intern",
-      "company": "Akshora AI Labs",
-      "mode": "Remote or on-site",
-      "city": "Noida",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation.",
+      "term": "3 or 6 months",
       "paid": true,
       "pay": [
         8000,
         18000
       ],
-      "checked": "2026-12-20",
-      "deadline": "2027-02-13",
-      "term": "3 or 6 months",
-      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+      "checked": "2026-12-23",
+      "deadline": "2027-02-13"
     },
     {
       "id": "akshora-computer-vision-202612",
       "title": "Computer Vision Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/computer-vision-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
       "skills": [
         "Python",
         "OpenCV",
@@ -158,29 +162,20 @@
         "Git"
       ],
       "work": "Work with images and video on object tracking and text recognition.",
-      "url": "https://akshoraailabs.com/careers/internships/computer-vision-intern",
-      "company": "Akshora AI Labs",
-      "mode": "Remote or on-site",
-      "city": "Noida",
+      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation.",
+      "term": "3 or 6 months",
       "paid": true,
       "pay": [
         8000,
         18000
       ],
-      "checked": "2026-12-20",
-      "deadline": "2027-02-13",
-      "term": "3 or 6 months",
-      "criteria": "Students and freshers with relevant coding skills can apply. Confirm your semester, hours and remote arrangement with the employer. Stipend depends on evaluation."
+      "checked": "2026-12-23",
+      "deadline": "2027-02-13"
     },
     {
-      "paid": true,
-      "pay": null,
-      "deadline": null,
-      "checked": "2026-12-19",
-      "term": "3–6 months",
       "id": "inferova-ai-ml",
-      "company": "Inferova Technologies",
       "title": "AI/ML Engineer Intern",
+      "company": "Inferova Technologies",
       "url": "https://inferova.com/careers-ai-ml",
       "mode": "Remote",
       "city": "India",
@@ -192,17 +187,17 @@
         "NLP"
       ],
       "work": "Train and deploy models for documents, voice and retrieval.",
-      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer."
-    },
-    {
+      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer.",
+      "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "deadline": null,
-      "checked": "2026-12-19",
-      "term": "3–6 months",
+      "checked": "2026-12-23",
+      "deadline": null
+    },
+    {
       "id": "inferova-fullstack",
-      "company": "Inferova Technologies",
       "title": "Full-Stack Developer Intern",
+      "company": "Inferova Technologies",
       "url": "https://inferova.com/careers-fullstack",
       "mode": "Remote",
       "city": "India",
@@ -214,17 +209,17 @@
         "REST APIs"
       ],
       "work": "Build dashboards and services for an enterprise AI platform.",
-      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer."
-    },
-    {
+      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer.",
+      "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "deadline": null,
-      "checked": "2026-12-19",
-      "term": "3–6 months",
+      "checked": "2026-12-23",
+      "deadline": null
+    },
+    {
       "id": "inferova-bd-sales",
-      "company": "Inferova Technologies",
       "title": "Business Development & Sales Intern",
+      "company": "Inferova Technologies",
       "url": "https://inferova.com/careers-bd-sales",
       "mode": "Remote",
       "city": "India",
@@ -234,17 +229,17 @@
         "Market Research"
       ],
       "work": "Research potential customers and support sales calls and partnerships.",
-      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer."
-    },
-    {
+      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer.",
+      "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "deadline": null,
-      "checked": "2026-12-19",
-      "term": "3–6 months",
+      "checked": "2026-12-23",
+      "deadline": null
+    },
+    {
       "id": "inferova-product-growth",
-      "company": "Inferova Technologies",
       "title": "Product & Growth Intern",
+      "company": "Inferova Technologies",
       "url": "https://inferova.com/careers-product-growth",
       "mode": "Remote",
       "city": "India",
@@ -255,17 +250,17 @@
         "Content"
       ],
       "work": "Study conversion funnels and test ways to improve adoption.",
-      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer."
-    },
-    {
+      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer.",
+      "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "deadline": null,
-      "checked": "2026-12-19",
-      "term": "3–6 months",
+      "checked": "2026-12-23",
+      "deadline": null
+    },
+    {
       "id": "inferova-founders-office",
-      "company": "Inferova Technologies",
       "title": "Founder’s Office Intern",
+      "company": "Inferova Technologies",
       "url": "https://inferova.com/careers-founders-office",
       "mode": "Remote",
       "city": "India",
@@ -275,17 +270,17 @@
         "Research"
       ],
       "work": "Help with customer onboarding, investor materials and market research.",
-      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer."
-    },
-    {
+      "criteria": "Remote within India. Confirm study-year eligibility, hours and stipend with the employer.",
+      "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "deadline": null,
-      "checked": "2026-12-20",
-      "term": "3–6 months",
+      "checked": "2026-12-23",
+      "deadline": null
+    },
+    {
       "id": "valura-836918cc",
-      "company": "Valura.AI",
       "title": "AI Engineering Intern (Python)",
+      "company": "Valura.AI",
       "url": "https://careers.valura.ai/836918cc-4b0f-4207-b364-e277600fd43f",
       "mode": "Remote or on-site",
       "city": "Chennai, Gandhinagar",
@@ -295,7 +290,12 @@
         "APIs"
       ],
       "work": "Develop Python agents for research and customer support.",
-      "criteria": "Strong Python required. Full-time preferred. Confirm availability and remote arrangement."
+      "criteria": "Strong Python required. Full-time preferred. Confirm availability and remote arrangement.",
+      "term": "3–6 months",
+      "paid": true,
+      "pay": null,
+      "checked": "2026-12-23",
+      "deadline": null
     },
     {
       "id": "akshora-rag-202612",
@@ -318,7 +318,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-20",
+      "checked": "2026-12-23",
       "deadline": "2027-02-13"
     },
     {
@@ -342,7 +342,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-20",
+      "checked": "2026-12-23",
       "deadline": "2027-02-13"
     },
     {
@@ -368,7 +368,7 @@
         12000,
         12000
       ],
-      "checked": "2026-12-19",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -393,7 +393,7 @@
         30000,
         30000
       ],
-      "checked": "2026-12-19",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -415,7 +415,7 @@
       "term": "2 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -435,7 +435,7 @@
       "term": "Not specified",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-19",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -458,7 +458,7 @@
         15000,
         15000
       ],
-      "checked": "2026-12-20",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -481,7 +481,7 @@
         15000,
         25000
       ],
-      "checked": "2026-12-20",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -504,7 +504,7 @@
         5000,
         8500
       ],
-      "checked": "2026-12-20",
+      "checked": "2026-12-23",
       "deadline": "2027-02-28"
     },
     {
@@ -527,7 +527,7 @@
         5000,
         8000
       ],
-      "checked": "2026-12-20",
+      "checked": "2026-12-23",
       "deadline": "2027-02-28"
     },
     {
@@ -550,7 +550,7 @@
         5000,
         10000
       ],
-      "checked": "2026-12-20",
+      "checked": "2026-12-23",
       "deadline": "2027-03-05"
     },
     {
@@ -572,7 +572,7 @@
       "term": "Not specified",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -596,7 +596,7 @@
         30000,
         30000
       ],
-      "checked": "2026-12-20",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -767,7 +767,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-21",
+      "checked": "2026-12-23",
       "deadline": "2027-01-31"
     },
     {
@@ -788,7 +788,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-21",
+      "checked": "2026-12-23",
       "deadline": "2027-01-31"
     },
     {
@@ -814,7 +814,7 @@
         1000,
         1000
       ],
-      "checked": "2026-12-21",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -840,7 +840,7 @@
         4000,
         10000
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -862,7 +862,7 @@
       "term": "Minimum 3 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -887,7 +887,7 @@
         25000,
         25000
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "deadline": "2026-12-31"
     },
     {
@@ -912,7 +912,7 @@
         15000,
         15000
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -937,7 +937,7 @@
         8000,
         8000
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -962,7 +962,7 @@
         8000,
         8000
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -987,7 +987,7 @@
         8000,
         8000
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -1012,7 +1012,7 @@
         8000,
         8000
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -1038,7 +1038,7 @@
         15000,
         25000
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "deadline": null
     },
     {
@@ -1063,7 +1063,162 @@
         8000,
         8000
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
+      "deadline": null
+    },
+    {
+      "id": "cehpoint-ai-automation-intern",
+      "title": "AI Automation Intern",
+      "company": "CEHPOINT",
+      "url": "https://www.cehpoint.co.in/careers/ai-automation-intern",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "AI agents",
+        "Webhooks",
+        "JSON",
+        "APIs"
+      ],
+      "work": "Build and test multi-agent workflows, API integrations and human approval checkpoints.",
+      "criteria": "Students and recent graduates; degree, semester, hours and Class 12 rules not stated.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        8000,
+        16000
+      ],
+      "checked": "2026-12-23",
+      "deadline": null
+    },
+    {
+      "id": "cehpoint-ai-engineering-intern",
+      "title": "AI Engineering Intern",
+      "company": "CEHPOINT",
+      "url": "https://www.cehpoint.co.in/careers/ai-engineering-intern",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "LLMs",
+        "RAG",
+        "Vector databases",
+        "REST APIs",
+        "Git"
+      ],
+      "work": "Build LLM applications, agents, vector-search pipelines and API integrations.",
+      "criteria": "Students and recent graduates; degree, semester, hours and Class 12 rules not stated.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        10000,
+        20000
+      ],
+      "checked": "2026-12-23",
+      "deadline": null
+    },
+    {
+      "id": "cehpoint-cyber-security-intern",
+      "title": "Cyber Security Intern",
+      "company": "CEHPOINT",
+      "url": "https://www.cehpoint.co.in/careers/cyber-security-intern",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "OWASP",
+        "Networking",
+        "Linux",
+        "Nmap",
+        "Burp Suite",
+        "AI security"
+      ],
+      "work": "Support vulnerability assessments, AI-system testing and remediation reporting.",
+      "criteria": "Students and recent graduates; degree, semester, hours and Class 12 rules not stated.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        8000,
+        16000
+      ],
+      "checked": "2026-12-23",
+      "deadline": null
+    },
+    {
+      "id": "cehpoint-ui-ux-design-intern",
+      "title": "UI/UX Design Intern",
+      "company": "CEHPOINT",
+      "url": "https://www.cehpoint.co.in/careers/uiux-design-intern",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "Figma",
+        "UI design",
+        "UX",
+        "Responsive design",
+        "Accessibility"
+      ],
+      "work": "Design responsive AI-product interfaces, user flows and Figma components.",
+      "criteria": "Students and recent graduates; degree, semester, hours and Class 12 rules not stated.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        8000,
+        15000
+      ],
+      "checked": "2026-12-23",
+      "deadline": null
+    },
+    {
+      "id": "cehpoint-corporate-legal-dpdp-intern",
+      "title": "Corporate Legal & DPDP Compliance Intern",
+      "company": "CEHPOINT",
+      "url": "https://www.cehpoint.co.in/careers/corporate-legal-dpdp-compliance-intern",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "DPDP Act",
+        "IT Act",
+        "Contract drafting",
+        "Legal research",
+        "Data privacy"
+      ],
+      "work": "Research technology law, review contracts and support DPDP compliance work.",
+      "criteria": "Students and recent graduates; degree, semester, hours and Class 12 rules not stated.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        8000,
+        15000
+      ],
+      "checked": "2026-12-23",
+      "deadline": null
+    },
+    {
+      "id": "cehpoint-full-stack-developer-intern",
+      "title": "Full-Stack Developer Intern",
+      "company": "CEHPOINT",
+      "url": "https://www.cehpoint.co.in/careers/full-stack-developer-intern",
+      "mode": "Remote",
+      "city": "India",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "work": "Build responsive React and Node.js applications with AI integrations.",
+      "criteria": "Students and recent graduates; degree, semester, hours and Class 12 rules not stated.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        10000,
+        20000
+      ],
+      "checked": "2026-12-23",
       "deadline": null
     }
   ]

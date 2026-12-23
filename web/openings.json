@@ -1220,6 +1220,56 @@
       ],
       "checked": "2026-12-23",
       "deadline": null
+    },
+    {
+      "id": "pactorize-sde-intern-mumbai-202612",
+      "title": "Software Development Engineer Intern",
+      "company": "Pactorize",
+      "url": "https://www.pactorize.com/careers/sde-intern-mumbai.html",
+      "mode": "Remote",
+      "city": "Mumbai",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "APIs",
+        "Databases",
+        "AI applications",
+        "Data structures",
+        "Git"
+      ],
+      "work": "Build full-stack and AI-powered software, backend services, data workflows, tests and cloud applications.",
+      "criteria": "Programming fundamentals and one language required. Degree, semester and Class 12 rules are not stated. Phase 1 is 15–20 hours weekly; Phase 2 is 40 hours weekly.",
+      "term": "6 months",
+      "paid": true,
+      "pay": [
+        20000,
+        20000
+      ],
+      "checked": "2026-12-23",
+      "deadline": null
+    },
+    {
+      "id": "ojasbyte-digital-marketing-intern-202612",
+      "title": "Digital Marketing Intern",
+      "company": "Ojasbyte Technologies",
+      "url": "https://ojasbytetechnologies.com/careers/digital-marketing-intern-6-month",
+      "mode": "Remote",
+      "city": "Bengaluru",
+      "skills": [
+        "Digital marketing",
+        "SEO",
+        "Google Analytics 4",
+        "Google Ads",
+        "Meta Ads",
+        "Content strategy"
+      ],
+      "work": "Support paid campaigns, technical SEO, conversion experiments, analytics reporting and content planning.",
+      "criteria": "Freshers and final-year candidates with full-time availability. Degree, Class 12 rules, hours and stipend amount are not stated.",
+      "term": "6 months",
+      "paid": true,
+      "pay": null,
+      "checked": "2026-12-23",
+      "deadline": null
     }
   ]
 }

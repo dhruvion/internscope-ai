@@ -1410,6 +1410,126 @@
       "pay": null,
       "checked": "2026-12-24",
       "deadline": null
+    },
+    {
+      "id": "cehpoint-ai-research-202612",
+      "title": "AI Research Intern",
+      "company": "CEHPOINT",
+      "url": "https://www.cehpoint.co.in/careers/ai-research-intern",
+      "mode": "Remote",
+      "city": null,
+      "skills": [
+        "Python",
+        "NLP",
+        "RAG",
+        "Model evaluation",
+        "PyTorch"
+      ],
+      "work": "Benchmark models and retrieval systems and report results.",
+      "criteria": "Lists ML and NLP foundations, advanced RAG and Python. Degree and year unstated.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        10000,
+        20000
+      ],
+      "checked": "2026-12-24",
+      "deadline": null
+    },
+    {
+      "id": "sdtc-kolkata-software-intern-202612",
+      "title": "Intern – Software Engineering",
+      "company": "SDTC Digital",
+      "url": "https://www.sdtcdigital.com/company/careers/intern/",
+      "mode": "On-site",
+      "city": "Kolkata",
+      "skills": [
+        "Programming",
+        "Debugging",
+        "Software testing"
+      ],
+      "work": "Implement and test features with an engineering mentor.",
+      "criteria": "Students and recent graduates with basic programming skills. No experience required.",
+      "term": "At least 3 months",
+      "paid": true,
+      "pay": [
+        10000,
+        10000
+      ],
+      "checked": "2026-12-24",
+      "deadline": null
+    },
+    {
+      "id": "technik-ai-process-automation-4502958109",
+      "title": "AI and Process Automation Intern",
+      "company": "Technik Spirits MedTech",
+      "url": "https://in.linkedin.com/jobs/view/ai-and-process-automation-intern-at-technik-spirits-medtech-pvt-ltd-4502958109",
+      "mode": "On-site",
+      "city": "Ahmedabad–Gandhinagar corridor",
+      "skills": [
+        "Google Sheets",
+        "Excel",
+        "Automation",
+        "Prompt engineering"
+      ],
+      "work": "Automate recurring office tasks, test workflows and train staff.",
+      "criteria": "Freshers and final-year students welcome. Office attendance in Bhat and a start by 20 January 2027 required.",
+      "term": "6 months",
+      "paid": true,
+      "pay": [
+        5000,
+        10000
+      ],
+      "checked": "2026-12-24",
+      "deadline": "2027-01-17"
+    },
+    {
+      "id": "vaibhav-global-jaipur-hr-858",
+      "title": "HR Intern",
+      "company": "Vaibhav Global",
+      "url": "https://www.vaibhavglobal.com/visit_career_details/858",
+      "mode": "On-site",
+      "city": "Jaipur",
+      "skills": [
+        "Recruitment",
+        "Onboarding",
+        "Excel",
+        "Communication"
+      ],
+      "work": "Assist with recruiting, onboarding and employee records.",
+      "criteria": "Pursuing or recently completed MBA or PGDM in HR or a relevant discipline. Zero to one year of experience.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        18000,
+        18000
+      ],
+      "checked": "2026-12-24",
+      "deadline": null
+    },
+    {
+      "id": "prodigal-mumbai-people-ops-5284033007",
+      "title": "People Ops Intern",
+      "company": "Prodigal",
+      "url": "https://job-boards.greenhouse.io/prodigal/jobs/5284033007",
+      "mode": "On-site",
+      "city": "Mumbai",
+      "skills": [
+        "HR operations",
+        "Onboarding",
+        "Documentation",
+        "Communication"
+      ],
+      "work": "Support onboarding, engagement, payroll administration and documentation.",
+      "criteria": "HR or admin experience is helpful. Degree and year requirements unstated.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        20000,
+        25000
+      ],
+      "checked": "2026-12-24",
+      "deadline": null
     }
   ]
 }

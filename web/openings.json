@@ -1679,6 +1679,194 @@
       ],
       "checked": "2026-12-25",
       "deadline": null
+    },
+    {
+      "id": "typeinpic-ai-ml-5314655",
+      "title": "AI / ML Engineer Intern",
+      "company": "TypeInPic",
+      "url": "https://wellfound.com/jobs/5314655-ai-ml-engineer-intern",
+      "mode": "Remote",
+      "city": null,
+      "skills": [
+        "Python",
+        "Computer vision",
+        "Model evaluation",
+        "Benchmarking"
+      ],
+      "work": "Evaluate image and document models and improve accuracy and latency.",
+      "criteria": "Practical projects or research in visual, document or language problems. Degree and semester unstated.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        5000,
+        15000
+      ],
+      "checked": "2026-12-25",
+      "deadline": null
+    },
+    {
+      "id": "save8-agent-research-5381560",
+      "title": "Agent Developer Intern / Researcher",
+      "company": "Save8",
+      "url": "https://wellfound.com/jobs/5381560-agent-developer-intern-researcher",
+      "mode": "Remote",
+      "city": null,
+      "skills": [
+        "LLMs",
+        "AI agents",
+        "Model evaluation",
+        "Prototyping"
+      ],
+      "work": "Prototype agents and evaluate them on real user tasks.",
+      "criteria": "A working LLM or agent project and strong coding are expected. No degree or years-of-experience requirement listed.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        100000,
+        200000
+      ],
+      "checked": "2026-12-25",
+      "deadline": null
+    },
+    {
+      "id": "valura-backend-74dad732",
+      "title": "Software Engineering Intern – Backend",
+      "company": "Valura.AI",
+      "url": "https://careers.valura.ai/74dad732-4af3-4a52-9413-ea4741b62616",
+      "mode": "Remote or on-site",
+      "city": "Chennai, Gandhinagar",
+      "skills": [
+        "Node.js",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "work": "Build backend APIs and real-time features and debug production services.",
+      "criteria": "Computer science or related bachelor’s or master’s students or recent graduates. Full-time preferred.",
+      "term": "3–6 months",
+      "paid": true,
+      "pay": null,
+      "checked": "2026-12-25",
+      "deadline": null
+    },
+    {
+      "id": "ambrstack-growth-4965764",
+      "title": "Growth Intern",
+      "company": "ambrstack",
+      "url": "https://wellfound.com/jobs/4965764-growth-intern-sales-follow-up-linkedin-newsletter",
+      "mode": "Remote",
+      "city": null,
+      "skills": [
+        "Content writing",
+        "Lead research",
+        "LinkedIn",
+        "CRM"
+      ],
+      "work": "Support sales follow-ups, LinkedIn and newsletter production.",
+      "criteria": "No marketing degree or sales experience required. At least four hours each weekday between 2 and 10 PM IST.",
+      "term": "6 months",
+      "paid": true,
+      "pay": [
+        25000,
+        25000
+      ],
+      "checked": "2026-12-25",
+      "deadline": null
+    },
+    {
+      "id": "skylent-growth-5376999",
+      "title": "Growth Marketing Intern",
+      "company": "Skylent Global",
+      "url": "https://wellfound.com/jobs/5376999-growth-marketing-intern-founding-team",
+      "mode": "Remote",
+      "city": null,
+      "skills": [
+        "Canva",
+        "Figma",
+        "Copywriting",
+        "Video editing"
+      ],
+      "work": "Create content, run campaigns and manage student communities.",
+      "criteria": "Current students are ineligible. Core hours 9:30 AM to 6:30 PM IST with possible extensions. Incentives separate from fixed stipend.",
+      "term": "6 months",
+      "paid": true,
+      "pay": [
+        5000,
+        5000
+      ],
+      "checked": "2026-12-25",
+      "deadline": null
+    },
+    {
+      "id": "akshora-performance-marketing-ads-202612",
+      "title": "Performance Marketing & Paid Ads Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/performance-marketing-ads-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "skills": [
+        "Google Ads",
+        "Meta Ads",
+        "Conversion tracking"
+      ],
+      "work": "Support ad campaigns, reporting and conversion tracking.",
+      "criteria": "B.Tech, BCA and MCA students, freshers and qualified career switchers can apply. Semester and Class 12 policy unstated.",
+      "term": "3 or 6 months",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-25",
+      "deadline": "2027-02-13"
+    },
+    {
+      "id": "akshora-seo-content-marketing-202612",
+      "title": "SEO & Content Marketing Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/seo-content-marketing-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "skills": [
+        "Keyword research",
+        "SEO writing",
+        "On-page SEO"
+      ],
+      "work": "Research keywords, write content and improve on-page search visibility.",
+      "criteria": "B.Tech, BCA and MCA students, freshers and qualified career switchers can apply. Semester and Class 12 policy unstated.",
+      "term": "3 or 6 months",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-25",
+      "deadline": "2027-02-13"
+    },
+    {
+      "id": "akshora-digital-marketing-202612",
+      "title": "Digital Marketing & Growth Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/digital-marketing-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "skills": [
+        "SEO",
+        "Content marketing",
+        "Social media",
+        "Analytics"
+      ],
+      "work": "Support search, content and social campaigns and measure results.",
+      "criteria": "B.Tech, BCA and MCA students, freshers and qualified career switchers can apply. Semester and Class 12 policy unstated.",
+      "term": "3 or 6 months",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-25",
+      "deadline": "2027-02-13"
     }
   ]
 }

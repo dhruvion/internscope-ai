@@ -2239,6 +2239,145 @@
       ],
       "checked": "2026-12-27",
       "deadline": "2027-02-13"
+    },
+    {
+      "id": "shukrah-gtm-engineer-5138138",
+      "title": "GTM Engineer Intern",
+      "company": "Shukrah",
+      "url": "https://wellfound.com/jobs/5138138-content-creator-intern-clone",
+      "mode": "Remote",
+      "city": "Hyderabad",
+      "skills": [
+        "Python",
+        "APIs",
+        "CRM automation"
+      ],
+      "work": "Build lead pipelines and connect sales and analytics tools.",
+      "criteria": "Students, recent graduates or applicants with up to two years of experience. Share an automation project.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        5000,
+        10000
+      ],
+      "checked": "2026-12-27",
+      "deadline": null
+    },
+    {
+      "id": "deteroid-performance-marketing-5206368",
+      "title": "Performance Marketing Intern (Meta Ads & Paid Acquisition)",
+      "company": "Deteroid",
+      "url": "https://wellfound.com/jobs/5206368-performance-marketing-intern-meta-ads-paid-acquisition",
+      "mode": "Remote",
+      "city": "Delhi",
+      "skills": [
+        "Meta Ads",
+        "GA4",
+        "Campaign analytics"
+      ],
+      "work": "Run lead generation and conversion campaigns and track results.",
+      "criteria": "Hands-on Meta Ads experience, two to three case studies and immediate full-time availability six days a week.",
+      "term": "3 months",
+      "paid": true,
+      "pay": [
+        15000,
+        20000
+      ],
+      "checked": "2026-12-27",
+      "deadline": null
+    },
+    {
+      "id": "launch91-social-media-marketing-5308840",
+      "title": "Social Media & Marketing Intern",
+      "company": "Launch91",
+      "url": "https://wellfound.com/jobs/5308840-social-media-marketing-intern",
+      "mode": "Remote with meetups",
+      "city": "New Delhi",
+      "skills": [
+        "Short-form video",
+        "Canva",
+        "Social media"
+      ],
+      "work": "Produce short videos and support social media outreach for a startup publication.",
+      "criteria": "Students or recent graduates from any stream. Three video samples and full-time availability required. Delhi NCR preferred for occasional shoots.",
+      "term": "3 months",
+      "paid": true,
+      "pay": [
+        10000,
+        10000
+      ],
+      "checked": "2026-12-27",
+      "deadline": null
+    },
+    {
+      "id": "fission-ai-marketing-engineer-5137301",
+      "title": "AI Marketing Engineer Intern",
+      "company": "Fission",
+      "url": "https://wellfound.com/jobs/5137301-ai-marketing-engineer-intern",
+      "mode": "On-site",
+      "city": "Hyderabad",
+      "skills": [
+        "Workflow automation",
+        "APIs",
+        "CRM",
+        "Prompt engineering"
+      ],
+      "work": "Automate prospect research, lead generation and marketing workflows.",
+      "criteria": "No formal experience required. Familiarity with automation tools and basic scripting expected.",
+      "term": "6 months",
+      "paid": true,
+      "pay": [
+        15000,
+        15000
+      ],
+      "checked": "2026-12-27",
+      "deadline": null
+    },
+    {
+      "id": "akshora-flutter-developer-202612",
+      "title": "Flutter Mobile Developer Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/flutter-developer-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "skills": [
+        "Flutter",
+        "Dart",
+        "Firebase"
+      ],
+      "work": "Build Android and iOS interfaces, integrate APIs and test on devices.",
+      "criteria": "Open to students and early-career developers with relevant skills. Specific semester requirement unspecified.",
+      "term": "3 or 6 months",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-27",
+      "deadline": "2027-02-13"
+    },
+    {
+      "id": "akshora-laravel-php-202612",
+      "title": "Laravel / PHP Intern",
+      "company": "Akshora AI Labs",
+      "url": "https://akshoraailabs.com/careers/internships/laravel-php-intern",
+      "mode": "Remote or on-site",
+      "city": "Noida",
+      "skills": [
+        "PHP",
+        "Laravel",
+        "MySQL"
+      ],
+      "work": "Build Laravel applications, admin tools and database queries.",
+      "criteria": "Open to students and early-career developers with relevant skills. Specific semester requirement unspecified.",
+      "term": "3 or 6 months",
+      "paid": true,
+      "pay": [
+        8000,
+        18000
+      ],
+      "checked": "2026-12-27",
+      "deadline": "2027-02-13"
     }
   ]
 }

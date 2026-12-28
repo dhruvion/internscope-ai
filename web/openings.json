@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "jobs": [
     {
       "id": "akshora-frontend-development-202612",
@@ -23,7 +23,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -48,7 +48,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -73,7 +73,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -97,7 +97,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -121,7 +121,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -145,7 +145,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -169,7 +169,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -191,7 +191,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -213,7 +213,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -233,7 +233,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -254,7 +254,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -274,7 +274,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -294,7 +294,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -318,7 +318,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -342,7 +342,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -368,7 +368,7 @@
         12000,
         12000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -393,7 +393,7 @@
         30000,
         30000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -415,7 +415,7 @@
       "term": "2 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -481,7 +481,7 @@
         15000,
         25000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -504,7 +504,7 @@
         5000,
         8500
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-28"
     },
     {
@@ -527,7 +527,7 @@
         5000,
         8000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-28"
     },
     {
@@ -550,7 +550,7 @@
         5000,
         10000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-03-05"
     },
     {
@@ -572,7 +572,7 @@
       "term": "Not specified",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -596,158 +596,8 @@
         30000,
         30000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
-    },
-    {
-      "id": "bharat-academix-ai-ml-full-stack-202612",
-      "title": "AI/ML & Full Stack Engineer Intern",
-      "company": "Bharat Academix",
-      "url": "https://www.bharatacademix.com/internships/ai-ml-full-stack-engineer",
-      "mode": "Remote",
-      "city": "India",
-      "skills": [
-        "Python",
-        "Machine learning",
-        "React",
-        "TypeScript",
-        "FastAPI"
-      ],
-      "work": "Build full-stack modules with Python AI backends, train models and contribute APIs, reviews and technical documentation.",
-      "criteria": "Students in the 2nd–4th year of a bachelor's or master's degree in computer science, AI, IT or electronics may apply; no Class 12 rule is stated.",
-      "term": "2–6 months",
-      "paid": true,
-      "pay": [
-        18000,
-        28000
-      ],
-      "checked": "2026-12-21",
-      "deadline": "2026-12-31"
-    },
-    {
-      "id": "bharat-academix-ai-ml-research-202612",
-      "title": "AI/ML Research Intern – LLMs & Vision",
-      "company": "Bharat Academix",
-      "url": "https://www.bharatacademix.com/internships/ai-ml-research-intern-llms-vision",
-      "mode": "Remote",
-      "city": "India",
-      "skills": [
-        "Python",
-        "PyTorch",
-        "Transformers",
-        "RAG",
-        "Computer vision"
-      ],
-      "work": "Develop retrieval pipelines, fine-tune language models and evaluate computer-vision research prototypes.",
-      "criteria": "Pursuing or completed B.Tech, M.Tech or MCA in computer science, AI or data science; strong Python, deep-learning and mathematics knowledge expected.",
-      "term": "2–6 months",
-      "paid": true,
-      "pay": [
-        18000,
-        30000
-      ],
-      "checked": "2026-12-21",
-      "deadline": "2026-12-31"
-    },
-    {
-      "id": "bharat-academix-data-science-ml-202612",
-      "title": "Data Science & Machine Learning Intern",
-      "company": "Bharat Academix",
-      "url": "https://www.bharatacademix.com/internships/data-science-machine-learning-internship",
-      "mode": "Remote",
-      "city": "India",
-      "skills": [
-        "Python",
-        "Pandas",
-        "NumPy",
-        "Scikit-learn",
-        "SQL",
-        "Power BI"
-      ],
-      "work": "Clean and analyse datasets, engineer features, train models and build data dashboards.",
-      "criteria": "Enrolled B.Tech, M.Tech or M.Sc student in data science, statistics, mathematics or computer science; proficiency in Python and SQL expected.",
-      "term": "3–6 months",
-      "paid": true,
-      "pay": [
-        16000,
-        26000
-      ],
-      "checked": "2026-12-21",
-      "deadline": "2026-12-31"
-    },
-    {
-      "id": "bharat-academix-software-developer-202612",
-      "title": "Software Developer Intern",
-      "company": "Bharat Academix",
-      "url": "https://www.bharatacademix.com/internships/software-developer-internship",
-      "mode": "Remote",
-      "city": "India",
-      "skills": [
-        "JavaScript",
-        "Python",
-        "React",
-        "SQL",
-        "Git"
-      ],
-      "work": "Implement interface components and APIs, write tests, debug issues and support database-backed services.",
-      "criteria": "Current student or recent graduate in computer science, IT or a related engineering branch; core programming and basic web-development knowledge expected.",
-      "term": "3–6 months",
-      "paid": true,
-      "pay": [
-        15000,
-        25000
-      ],
-      "checked": "2026-12-21",
-      "deadline": "2026-12-31"
-    },
-    {
-      "id": "bharat-academix-digital-marketing-202612",
-      "title": "Digital Marketing Intern",
-      "company": "Bharat Academix",
-      "url": "https://www.bharatacademix.com/internships/digital-marketing-internship",
-      "mode": "Remote",
-      "city": "India",
-      "skills": [
-        "SEO",
-        "Content marketing",
-        "Social media",
-        "Google Analytics",
-        "Canva"
-      ],
-      "work": "Support SEO, educational content, social campaigns and performance reporting.",
-      "criteria": "Undergraduate student in business, marketing, communications, English or engineering; relevant writing and analytics familiarity expected.",
-      "term": "3 months",
-      "paid": true,
-      "pay": [
-        10000,
-        18000
-      ],
-      "checked": "2026-12-21",
-      "deadline": "2026-12-31"
-    },
-    {
-      "id": "bharat-academix-academic-outreach-202612",
-      "title": "Academic Partnerships & University Outreach Intern",
-      "company": "Bharat Academix",
-      "url": "https://www.bharatacademix.com/internships/academic-partnerships-university-outreach-intern",
-      "mode": "Remote",
-      "city": "India",
-      "skills": [
-        "Partnership research",
-        "Business communication",
-        "CRM",
-        "Event coordination"
-      ],
-      "work": "Research academic partners, draft proposals, coordinate college events and maintain outreach records.",
-      "criteria": "Pursuing or completed degree in business, communications, public relations or engineering; strong English and Hindi communication expected.",
-      "term": "2–6 months",
-      "paid": true,
-      "pay": [
-        12000,
-        20000
-      ],
-      "checked": "2026-12-21",
-      "deadline": "2026-12-31"
     },
     {
       "id": "supergig-business-development-intern-202612",
@@ -767,7 +617,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-01-31"
     },
     {
@@ -788,7 +638,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-01-31"
     },
     {
@@ -840,7 +690,7 @@
         4000,
         10000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -862,7 +712,7 @@
       "term": "Minimum 3 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -887,7 +737,7 @@
         25000,
         25000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2026-12-31"
     },
     {
@@ -1063,7 +913,7 @@
         8000,
         8000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1089,7 +939,7 @@
         8000,
         16000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1116,7 +966,7 @@
         10000,
         20000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1142,7 +992,7 @@
         8000,
         16000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1167,7 +1017,7 @@
         8000,
         15000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1192,7 +1042,7 @@
         8000,
         15000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1218,7 +1068,7 @@
         10000,
         20000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1268,7 +1118,7 @@
       "term": "6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1293,7 +1143,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -1318,7 +1168,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -1408,7 +1258,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1433,7 +1283,7 @@
         10000,
         20000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1456,7 +1306,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1504,7 +1354,7 @@
         18000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1528,7 +1378,7 @@
         20000,
         25000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1553,7 +1403,7 @@
         1000,
         1000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1578,7 +1428,7 @@
         35000,
         35000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1605,7 +1455,7 @@
         5000,
         5000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1629,7 +1479,7 @@
         5000,
         5000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1653,7 +1503,7 @@
         15000,
         25000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1677,7 +1527,7 @@
         15000,
         15000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1701,7 +1551,7 @@
         5000,
         15000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1725,7 +1575,7 @@
         100000,
         200000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1747,7 +1597,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1771,7 +1621,7 @@
         25000,
         25000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1795,7 +1645,7 @@
         5000,
         5000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1818,7 +1668,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -1841,7 +1691,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -1865,7 +1715,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -1888,7 +1738,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1911,7 +1761,7 @@
         8000,
         15000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1934,7 +1784,7 @@
         10000,
         15000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1957,7 +1807,7 @@
         10000,
         30000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -1978,7 +1828,7 @@
       "term": "6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -2002,7 +1852,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -2026,7 +1876,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -2049,7 +1899,7 @@
         50000,
         150000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -2073,7 +1923,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -2097,7 +1947,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -2122,7 +1972,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -2145,7 +1995,7 @@
         8000,
         10000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -2168,7 +2018,7 @@
         8000,
         12000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -2191,7 +2041,7 @@
         30000,
         30000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -2214,7 +2064,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -2237,7 +2087,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -2260,7 +2110,7 @@
         5000,
         10000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -2283,7 +2133,7 @@
         15000,
         20000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -2306,7 +2156,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -2330,7 +2180,7 @@
         15000,
         15000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": null
     },
     {
@@ -2353,7 +2203,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
     },
     {
@@ -2376,8 +2226,162 @@
         8000,
         18000
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "deadline": "2027-02-13"
+    },
+    {
+      "id": "tirupati-power-sales-5388913",
+      "title": "Business Development (Sales) Intern",
+      "company": "Tirupati Power Enterprises",
+      "url": "https://wellfound.com/jobs/5388913-business-development-sales-intern",
+      "mode": "Remote",
+      "city": "Kolkata",
+      "skills": [
+        "Sales outreach",
+        "Spreadsheets",
+        "English"
+      ],
+      "work": "Research electrical supply vendors, support quotes and follow up with buyers.",
+      "criteria": "English and spreadsheet skills. Remote in India, five days a week. Additional incentives are separate from fixed pay.",
+      "term": "3 months",
+      "paid": true,
+      "pay": [
+        3000,
+        5000
+      ],
+      "checked": "2026-12-28",
+      "deadline": null
+    },
+    {
+      "id": "kents-coffee-founders-office-5318934",
+      "title": "Founder’s Office Intern (Growth & Operations)",
+      "company": "Kents Coffee",
+      "url": "https://wellfound.com/jobs/5318934-founder-s-office-intern-on-site-only",
+      "mode": "On-site",
+      "city": "Bengaluru",
+      "skills": [
+        "Operations",
+        "Market research",
+        "Communication"
+      ],
+      "work": "Support founders with growth projects and business operations.",
+      "criteria": "No prior experience required. Whitefield office, six days a week.",
+      "term": "6 months",
+      "paid": true,
+      "pay": [
+        10000,
+        10000
+      ],
+      "checked": "2026-12-28",
+      "deadline": null
+    },
+    {
+      "id": "synq-founders-office-5377171",
+      "title": "Founder’s Office Intern",
+      "company": "Synq AI",
+      "url": "https://wellfound.com/jobs/5377171-founder-s-office-intern",
+      "mode": "On-site",
+      "city": "Gurugram",
+      "skills": [
+        "Communication",
+        "AI tools",
+        "Customer discovery"
+      ],
+      "work": "Visit customers and support the founder on business and product priorities.",
+      "criteria": "No specific degree or college required. Comfortable meeting customers and using AI tools.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": null,
+      "checked": "2026-12-28",
+      "deadline": null
+    },
+    {
+      "id": "adynatos-business-operations-5376925",
+      "title": "Business Operations & Admin Intern",
+      "company": "Adynatos AI",
+      "url": "https://wellfound.com/jobs/5376925-business-operations-admin-intern",
+      "mode": "Hybrid",
+      "city": "Bengaluru",
+      "skills": [
+        "Administration",
+        "Spreadsheets",
+        "Documentation"
+      ],
+      "work": "Support operations, bookkeeping records and product registrations.",
+      "criteria": "Students can apply. Bengaluru residents only because of occasional bank visits. 10–15 hours per week.",
+      "term": "3 months",
+      "paid": true,
+      "pay": [
+        5000,
+        7000
+      ],
+      "checked": "2026-12-28",
+      "deadline": null
+    },
+    {
+      "id": "oli-hue-business-development-5389554",
+      "title": "Business Development Intern",
+      "company": "Oli & Hue",
+      "url": "https://wellfound.com/jobs/5389554-business-development-intern",
+      "mode": "On-site",
+      "city": "Bengaluru",
+      "skills": [
+        "Sales outreach",
+        "English",
+        "Hindi"
+      ],
+      "work": "Call and qualify leads for interior design projects, then track follow-ups.",
+      "criteria": "Graduates in any field with up to one year of experience. Full-time in HSR Layout, Monday through Friday.",
+      "term": "6 months",
+      "paid": true,
+      "pay": null,
+      "checked": "2026-12-28",
+      "deadline": null
+    },
+    {
+      "id": "livaa-founders-office-5153911",
+      "title": "Founder’s Office Intern",
+      "company": "Livaa",
+      "url": "https://wellfound.com/jobs/5153911-founder-s-office-intern",
+      "mode": "On-site",
+      "city": "Hyderabad",
+      "skills": [
+        "Operations",
+        "Communication",
+        "MS Office"
+      ],
+      "work": "Coordinate founder priorities, projects and reporting at a consumer health startup.",
+      "criteria": "Strong organisation and communication required. Startup or operations experience is preferred.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        15000,
+        20000
+      ],
+      "checked": "2026-12-28",
+      "deadline": null
+    },
+    {
+      "id": "plexomind-ai-engineer-5317590",
+      "title": "AI Engineer Intern",
+      "company": "PlexoMind Technologies",
+      "url": "https://wellfound.com/jobs/5317590-ai-engineer-intern",
+      "mode": "Remote",
+      "city": "Bengaluru",
+      "skills": [
+        "Python",
+        "REST APIs",
+        "Git",
+        "LLMs",
+        "RAG"
+      ],
+      "work": "Build and test LLM workflows, document search and business integrations.",
+      "criteria": "No prior employment experience required. One explainable AI project and working Python or JavaScript skills are required. Degree and semester are unspecified.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": null,
+      "checked": "2026-12-28",
+      "deadline": null
     }
   ]
 }

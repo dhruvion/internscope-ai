@@ -3113,6 +3113,161 @@
       "pay": null,
       "checked": "2027-01-01",
       "deadline": null
+    },
+    {
+      "id": "metapercept-pune-digital-marketing-intern",
+      "title": "Digital Marketing Intern",
+      "company": "Metapercept Technology Services",
+      "url": "https://wellfound.com/jobs/4688316-digital-marketing-intern",
+      "mode": "On-site",
+      "city": "Pune",
+      "skills": [
+        "SEO",
+        "Social media",
+        "Marketing analytics"
+      ],
+      "work": "Support digital campaigns, content and online performance tracking.",
+      "criteria": "Posting targets fresh graduates interested in digital marketing. Based in Hadapsar. Lunch included.",
+      "term": "6 months",
+      "paid": true,
+      "pay": [
+        7500,
+        7500
+      ],
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "futurestrive-chennai-marketing-content-intern",
+      "title": "Marketing & Content Intern",
+      "company": "FutureStrive",
+      "url": "https://wellfound.com/jobs/5161407-marketing-content-intern-content-social-seo-geo",
+      "mode": "On-site",
+      "city": "Chennai",
+      "skills": [
+        "Content creation",
+        "Social media",
+        "SEO"
+      ],
+      "work": "Create content and manage marketing channels.",
+      "criteria": "Final-year students welcomed. Earlier-semester eligibility unconfirmed. Prior content work is expected. In person five days a week.",
+      "term": "3 months",
+      "paid": true,
+      "pay": [
+        15000,
+        30000
+      ],
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "clicks-and-co-pune-social-media-intern",
+      "title": "Social Media & Digital Marketing Intern",
+      "company": "Clicks and Co Media",
+      "url": "https://wellfound.com/jobs/5015950-social-media-digital-marketing-intern",
+      "mode": "On-site",
+      "city": "Pune",
+      "skills": [
+        "Social media",
+        "Content creation",
+        "Digital marketing"
+      ],
+      "work": "Support brand content and campaigns for an agency.",
+      "criteria": "No formal work experience required. Degree and semester unspecified. Kharadi office, Monday to Saturday, 10 am to 8 pm.",
+      "term": "6 months",
+      "paid": true,
+      "pay": [
+        12000,
+        18000
+      ],
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "ramya-ventures-digital-marketing-intern",
+      "title": "Digital Marketing Intern",
+      "company": "Ramya Ventures",
+      "url": "https://wellfound.com/jobs/5314921-digital-marketing-intern",
+      "mode": "Remote",
+      "city": "Mumbai",
+      "skills": [
+        "Digital marketing",
+        "Social media",
+        "Campaign reporting"
+      ],
+      "work": "Plan and run marketing across company and client brands.",
+      "criteria": "Students and recent graduates can apply. Semester unspecified. Fixed monthly stipend plus performance bonus. Flexible hours.",
+      "term": "3 months",
+      "paid": true,
+      "pay": [
+        2000,
+        2000
+      ],
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "onelab-pune-ai-product-engineering-intern",
+      "title": "AI Product & Engineering Intern",
+      "company": "Onelab Ventures",
+      "url": "https://wellfound.com/jobs/5149540-ai-product-engineering-intern",
+      "mode": "Hybrid",
+      "city": "Pune",
+      "skills": [
+        "AI prototyping",
+        "Product engineering",
+        "APIs"
+      ],
+      "work": "Prototype AI-enabled products and support engineering delivery.",
+      "criteria": "Related degree preferred. No formal work experience required. Semester unspecified. Full-time hybrid in Baner. Listing displays ₹15,000 without a pay period.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": null,
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "superset-part-time-business-development-intern",
+      "title": "Business Development & Growth Intern",
+      "company": "SuperSet",
+      "url": "https://wellfound.com/jobs/5431913-business-development-growth-intern-part-time",
+      "mode": "Remote",
+      "city": "Bengaluru",
+      "skills": [
+        "Outbound sales",
+        "Partner onboarding",
+        "Communication"
+      ],
+      "work": "Contact prospective partners and support onboarding and listing quality.",
+      "criteria": "No formal work experience required. Degree and semester unspecified. Part-time remote in India. Paid plus performance incentives. Monthly base unspecified.",
+      "term": "2 months",
+      "paid": true,
+      "pay": null,
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "auto-wisdom-frontend-engineering-intern",
+      "title": "Frontend Engineering Intern",
+      "company": "Auto Wisdom",
+      "url": "https://wellfound.com/jobs/3534348-software-developer-frontend-intern-1-b-tech-2027-28",
+      "mode": "Remote",
+      "city": null,
+      "skills": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
+      "work": "Develop features and debug an existing frontend codebase.",
+      "criteria": "Graduation in 2027 or 2028 is preferred. Practical React and Next.js experience required. Remote within India.",
+      "term": "At least 4 months",
+      "paid": true,
+      "pay": [
+        5000,
+        5000
+      ],
+      "checked": "2027-01-01",
+      "deadline": null
     }
   ]
 }

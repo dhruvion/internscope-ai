@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "jobs": [
     {
       "id": "akshora-frontend-development-202612",
@@ -23,7 +23,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -48,7 +48,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -73,7 +73,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -97,7 +97,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -121,7 +121,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -145,7 +145,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -169,7 +169,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -191,7 +191,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -213,7 +213,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -233,7 +233,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -254,7 +254,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -274,7 +274,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -294,7 +294,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -318,7 +318,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -342,7 +342,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -368,7 +368,7 @@
         12000,
         12000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -393,7 +393,7 @@
         30000,
         30000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -415,7 +415,7 @@
       "term": "2 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -438,7 +438,7 @@
         15000,
         25000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -529,7 +529,7 @@
       "term": "Not specified",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -553,7 +553,7 @@
         30000,
         30000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -574,7 +574,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-01-31"
     },
     {
@@ -595,7 +595,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-01-31"
     },
     {
@@ -647,7 +647,7 @@
         4000,
         10000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -669,33 +669,8 @@
       "term": "Minimum 3 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
-    },
-    {
-      "id": "broadcastwell-marketing-content-intern-202612",
-      "title": "Marketing and Content Intern",
-      "company": "Broadcastwell",
-      "url": "https://broadcastwell.com/careers/marketing-and-content-intern",
-      "mode": "Remote",
-      "city": "India",
-      "skills": [
-        "Content writing",
-        "Editing",
-        "Fact checking",
-        "Source attribution",
-        "Accessibility"
-      ],
-      "work": "Draft content from approved research, verify facts and limitations and prepare accessible publishing assets.",
-      "criteria": "Adults legally eligible to work in India with strong written English may apply; appointment depends on completed lawyer, EOR and payroll review.",
-      "term": "12 weeks",
-      "paid": true,
-      "pay": [
-        25000,
-        25000
-      ],
-      "checked": "2026-12-31",
-      "deadline": "2026-12-31"
     },
     {
       "id": "krosz-web-development-intern-202612",
@@ -773,31 +748,6 @@
       "deadline": null
     },
     {
-      "id": "krosz-visa-ops-crm-intern-202612",
-      "title": "Visa Operations / CRM Intern",
-      "company": "Krosz",
-      "url": "https://krosz.com/jobs/freshers?track=Visa+Ops+%2F+CRM+Intern",
-      "mode": "Remote",
-      "city": "India",
-      "skills": [
-        "Document review",
-        "CRM",
-        "Customer communication",
-        "Operations",
-        "Attention to detail"
-      ],
-      "work": "Check visa documents, update CRM records and keep travellers informed.",
-      "criteria": "Students, freshers and recent graduates across India may apply; degree, study-year and Class 12 rules are not stated.",
-      "term": "6 months",
-      "paid": true,
-      "pay": [
-        8000,
-        8000
-      ],
-      "checked": "2026-12-25",
-      "deadline": null
-    },
-    {
       "id": "baalvion-performance-internship-program-202612",
       "title": "Performance-Based Internship Program",
       "company": "Baalvion",
@@ -845,7 +795,7 @@
         8000,
         8000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -871,7 +821,7 @@
         8000,
         16000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -898,7 +848,7 @@
         10000,
         20000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -924,7 +874,7 @@
         8000,
         16000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -949,7 +899,7 @@
         8000,
         15000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -974,7 +924,7 @@
         8000,
         15000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1000,7 +950,7 @@
         10000,
         20000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1023,7 +973,7 @@
       "term": "6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1048,7 +998,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -1073,7 +1023,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -1163,7 +1113,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1188,7 +1138,7 @@
         10000,
         20000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1211,7 +1161,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1235,7 +1185,7 @@
         18000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1259,7 +1209,7 @@
         20000,
         25000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1284,7 +1234,7 @@
         1000,
         1000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1309,7 +1259,7 @@
         35000,
         35000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1384,7 +1334,7 @@
         15000,
         25000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1408,7 +1358,7 @@
         15000,
         15000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1432,7 +1382,7 @@
         5000,
         15000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1456,7 +1406,7 @@
         100000,
         200000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1478,7 +1428,7 @@
       "term": "3–6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1502,7 +1452,7 @@
         25000,
         25000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1526,7 +1476,7 @@
         5000,
         5000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1549,7 +1499,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -1572,7 +1522,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -1596,7 +1546,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -1619,7 +1569,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1642,7 +1592,7 @@
         8000,
         15000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1665,7 +1615,7 @@
         10000,
         15000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1688,7 +1638,7 @@
         10000,
         30000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1709,7 +1659,7 @@
       "term": "6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1733,7 +1683,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -1757,7 +1707,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -1780,7 +1730,7 @@
         50000,
         150000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1804,7 +1754,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1828,7 +1778,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1853,7 +1803,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1876,7 +1826,7 @@
         8000,
         10000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1899,7 +1849,7 @@
         8000,
         12000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1922,7 +1872,7 @@
         30000,
         30000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -1945,7 +1895,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -1968,7 +1918,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -1991,7 +1941,7 @@
         5000,
         10000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2014,7 +1964,7 @@
         15000,
         20000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2037,7 +1987,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2061,7 +2011,7 @@
         15000,
         15000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2084,7 +2034,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -2107,7 +2057,7 @@
         8000,
         18000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": "2027-02-13"
     },
     {
@@ -2130,7 +2080,7 @@
         3000,
         5000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2153,7 +2103,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2173,7 +2123,7 @@
       "term": "Not specified",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2196,7 +2146,7 @@
         5000,
         7000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2216,7 +2166,7 @@
       "term": "6 months",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2239,7 +2189,7 @@
         15000,
         20000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2261,7 +2211,7 @@
       "term": "Not specified",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2284,7 +2234,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2307,7 +2257,7 @@
         30000,
         30000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2330,7 +2280,7 @@
         12000,
         12000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2353,7 +2303,7 @@
         30000,
         30000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2376,7 +2326,7 @@
         30000,
         30000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2399,7 +2349,7 @@
         7000,
         7000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2424,7 +2374,7 @@
         15000,
         25000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2448,7 +2398,7 @@
         40000,
         60000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2471,7 +2421,7 @@
         40000,
         60000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2494,7 +2444,7 @@
         10000,
         15000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2517,7 +2467,7 @@
         1000,
         3000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2540,7 +2490,7 @@
         7000,
         15000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2563,7 +2513,7 @@
         2000,
         2000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2586,7 +2536,7 @@
         20000,
         20000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2607,7 +2557,7 @@
       "term": "Not specified",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2627,7 +2577,7 @@
       "term": "Not specified",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2650,7 +2600,7 @@
         15000,
         30000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2670,7 +2620,7 @@
       "term": "8–12 weeks",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2693,7 +2643,7 @@
         10000,
         10000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2716,7 +2666,7 @@
         25000,
         50000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2739,7 +2689,7 @@
         10000,
         15000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2762,7 +2712,7 @@
         5000,
         7000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2782,7 +2732,7 @@
       "term": "2–3 months, extendable",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2806,7 +2756,7 @@
         15000,
         20000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2829,7 +2779,7 @@
         20000,
         20000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2849,7 +2799,7 @@
       "term": "Not specified",
       "paid": true,
       "pay": null,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2873,7 +2823,7 @@
         75000,
         75000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2896,7 +2846,7 @@
         10000,
         15000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2919,7 +2869,7 @@
         30000,
         30000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "deadline": null
     },
     {
@@ -2942,7 +2892,226 @@
         5000,
         5000
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "double-ai-gtm-solutions-intern",
+      "title": "AI GTM, Sales & Solutions Engineering Intern",
+      "company": "Double AI",
+      "url": "https://wellfound.com/jobs/5449315-ai-gtm-sales-solutions-engineering-intern",
+      "mode": "Remote",
+      "city": "Bengaluru",
+      "skills": [
+        "AI agents",
+        "APIs",
+        "Workflow automation"
+      ],
+      "work": "Build agent prototypes, customer integrations and demos.",
+      "criteria": "Requires an AI agent system you actively use and can demonstrate. Degree and semester unspecified. Remote in India.",
+      "term": "4–6 months",
+      "paid": true,
+      "pay": [
+        10000,
+        15000
+      ],
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "ai-planet-hyderabad-talent-intern",
+      "title": "HR and Talent Intern",
+      "company": "AI Planet",
+      "url": "https://wellfound.com/jobs/5373580-hr-and-talent-intern-founder-s-office",
+      "mode": "On-site",
+      "city": "Hyderabad",
+      "skills": [
+        "Recruitment",
+        "Communication",
+        "Campus outreach"
+      ],
+      "work": "Support hiring and develop campus relationships.",
+      "criteria": "Final-year 2027 students or 2026 graduates only. On-site in Hyderabad.",
+      "term": "3 or 6 months",
+      "paid": true,
+      "pay": [
+        20000,
+        20000
+      ],
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "upvelo-healthcare-business-development-intern",
+      "title": "Business Development Intern",
+      "company": "Upvelo Growth",
+      "url": "https://wellfound.com/jobs/5385891-business-development-intern",
+      "mode": "Hybrid",
+      "city": "Bengaluru, Surat",
+      "skills": [
+        "Lead generation",
+        "Sales",
+        "CRM"
+      ],
+      "work": "Visit and call clinics and labs and demonstrate healthcare software.",
+      "criteria": "Second- or third-year students from any stream. Local visits are part of the role. Base stipend plus performance incentives.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        15000,
+        15000
+      ],
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "wysa-bengaluru-technical-product-intern",
+      "title": "Technical Product Intern",
+      "company": "Wysa",
+      "url": "https://wellfound.com/jobs/5206361-technical-product-intern",
+      "mode": "Hybrid",
+      "city": "Bengaluru",
+      "skills": [
+        "Product research",
+        "Prototyping",
+        "Communication"
+      ],
+      "work": "Support product research and prototype technical workflows.",
+      "criteria": "Final-year bachelor’s student or graduate degree holder. Office with work-from-home flexibility. ₹20,000–₹25,000 listed without a pay period.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": null,
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "spacenos-ai-product-management-intern",
+      "title": "AI Product Management Intern",
+      "company": "Spacenos",
+      "url": "https://wellfound.com/jobs/4036974-ai-product-management-intern-urgent-remote",
+      "mode": "Remote or on-site",
+      "city": "Bengaluru",
+      "skills": [
+        "Product management",
+        "AI workflows",
+        "Documentation"
+      ],
+      "work": "Research AI tools, design workflows and build internal tools.",
+      "criteria": "Requires a self-built tool or workflow. Degree and semester unspecified. Bengaluru or remote. Up to ₹12,000 performance bonus separate.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": [
+        5000,
+        5000
+      ],
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "ai-planet-hyderabad-product-intern",
+      "title": "Product Intern (Founder’s Office)",
+      "company": "AI Planet",
+      "url": "https://wellfound.com/jobs/5373631-product-intern-founder-s-office",
+      "mode": "On-site",
+      "city": "Hyderabad",
+      "skills": [
+        "Product research",
+        "Prototyping",
+        "Customer discovery"
+      ],
+      "work": "Explore customer needs and prototype product concepts.",
+      "criteria": "Final-year 2027 students or 2026 graduates only. On-site in Hyderabad.",
+      "term": "3 or 6 months",
+      "paid": true,
+      "pay": [
+        20000,
+        20000
+      ],
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "ai-planet-hyderabad-gtm-engineering-intern",
+      "title": "GTM Engineering Intern",
+      "company": "AI Planet",
+      "url": "https://wellfound.com/jobs/5373615-gtm-engineering-intern-founder-s-office",
+      "mode": "On-site",
+      "city": "Hyderabad",
+      "skills": [
+        "Outreach automation",
+        "Lead research",
+        "Communication"
+      ],
+      "work": "Build and improve outreach workflows for go-to-market operations.",
+      "criteria": "Final-year 2027 students or 2026 graduates only. Engineering or CS preferred. On-site in Hyderabad.",
+      "term": "3 or 6 months",
+      "paid": true,
+      "pay": [
+        20000,
+        20000
+      ],
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "marshmallow-robotics-business-development-intern",
+      "title": "Founding Business Development Intern",
+      "company": "Marshmallow Robotics",
+      "url": "https://wellfound.com/jobs/5243255-founding-bd-associate-clone",
+      "mode": "Remote after training",
+      "city": "Bengaluru",
+      "skills": [
+        "Business development",
+        "Hindi",
+        "English"
+      ],
+      "work": "Prospect and sign partners for a robotics company.",
+      "criteria": "Students and recent graduates welcome. Degree and semester unspecified. Stipend up to ₹25,000 monthly plus incentives. Remote after Bengaluru or virtual training.",
+      "term": "2 months",
+      "paid": true,
+      "pay": null,
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "enterpret-bengaluru-backend-intern",
+      "title": "Software Engineering Intern (Backend)",
+      "company": "Enterpret",
+      "url": "https://job-boards.greenhouse.io/enterpret/jobs/7847134003",
+      "mode": "On-site",
+      "city": "Bengaluru",
+      "skills": [
+        "Backend development",
+        "APIs",
+        "Databases"
+      ],
+      "work": "Develop backend services for a customer intelligence platform.",
+      "criteria": "Backend development fundamentals expected. Degree and year unspecified.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": null,
+      "checked": "2027-01-01",
+      "deadline": null
+    },
+    {
+      "id": "enterpret-bengaluru-machine-learning-intern",
+      "title": "Machine Learning Intern",
+      "company": "Enterpret",
+      "url": "https://job-boards.greenhouse.io/enterpret/jobs/7723230003",
+      "mode": "On-site",
+      "city": "Bengaluru",
+      "skills": [
+        "Python",
+        "Machine learning",
+        "LLMs",
+        "Evaluation"
+      ],
+      "work": "Prototype and evaluate LLM features for customer intelligence.",
+      "criteria": "Full-time on-site availability with intent to convert. Relevant ML project experience expected.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": null,
+      "checked": "2027-01-01",
       "deadline": null
     }
   ]

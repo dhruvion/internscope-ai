@@ -3380,6 +3380,198 @@
       ],
       "checked": "2027-01-02",
       "deadline": null
+    },
+    {
+      "id": "kaiko-studios-mumbai-graphic-design-intern",
+      "title": "Graphic Design Intern",
+      "company": "Kaiko Studios",
+      "url": "https://wellfound.com/jobs/5159690-design-intern-clone",
+      "mode": "Hybrid",
+      "city": "Mumbai",
+      "skills": [
+        "Graphic design",
+        "Visual storytelling",
+        "Brand design"
+      ],
+      "work": "Create visual assets for client and brand projects.",
+      "criteria": "Senior students or recent graduates preferred in design, media or arts. Earlier-year eligibility uncertain. Office with work-from-home flexibility. Paid, with monthly amount unspecified.",
+      "term": "3 months",
+      "paid": true,
+      "pay": null,
+      "checked": "2027-01-02",
+      "deadline": null
+    },
+    {
+      "id": "metro-surfaces-mumbai-market-research-intern",
+      "title": "Market Research & Business Development Intern",
+      "company": "Metro Surfaces",
+      "url": "https://wellfound.com/jobs/5240557-market-research-business-development-intern",
+      "mode": "Hybrid",
+      "city": "Mumbai",
+      "skills": [
+        "Market research",
+        "Sales",
+        "Presentation"
+      ],
+      "work": "Research competitors and support sales and field visits.",
+      "criteria": "Degree and semester unspecified. ₹12,000 per month full-time. Part-time pay is prorated. Three office days a week and field visits.",
+      "term": "3–6 months",
+      "paid": true,
+      "pay": [
+        12000,
+        12000
+      ],
+      "checked": "2027-01-02",
+      "deadline": null
+    },
+    {
+      "id": "kaiko-studios-mumbai-social-media-design-intern",
+      "title": "Social Media Design Intern",
+      "company": "Kaiko Studios",
+      "url": "https://wellfound.com/jobs/4322085-social-media-intern",
+      "mode": "Hybrid",
+      "city": "Mumbai",
+      "skills": [
+        "Social media design",
+        "Visual design",
+        "Content creation"
+      ],
+      "work": "Create visual content for campaigns and social channels.",
+      "criteria": "Current students or recent graduates in design or marketing. Semester unspecified. Office with work-from-home flexibility. Paid, with monthly amount unspecified.",
+      "term": "3 months",
+      "paid": true,
+      "pay": null,
+      "checked": "2027-01-02",
+      "deadline": null
+    },
+    {
+      "id": "frinso-mumbai-management-trainee-intern",
+      "title": "Management Trainee Intern",
+      "company": "Frinso Technologies",
+      "url": "https://wellfound.com/jobs/5456941-managment-trainee-intern",
+      "mode": "On-site",
+      "city": "Mumbai",
+      "skills": [
+        "Operations",
+        "Excel",
+        "Project coordination"
+      ],
+      "work": "Track operations, project milestones and reporting.",
+      "criteria": "Graduates or postgraduates from the 2025, 2026 or 2027 batches. Six office days a week in Andheri East. The posting lists ₹12,000–₹18,000 without a pay period.",
+      "term": "Not specified",
+      "paid": true,
+      "pay": null,
+      "checked": "2027-01-02",
+      "deadline": null
+    },
+    {
+      "id": "great-move-studio-graphic-design-intern",
+      "title": "Graphic Design Intern",
+      "company": "Great Move Studio",
+      "url": "https://wellfound.com/jobs/3807491-graphic-design-intern",
+      "mode": "Remote or hybrid",
+      "city": "Mumbai",
+      "skills": [
+        "Graphic design",
+        "Illustration",
+        "Motion graphics"
+      ],
+      "work": "Create visual assets and illustrations for brands.",
+      "criteria": "Practical design skills expected. Degree and semester unspecified. Remote or hybrid in Mumbai. Stipend amount depends on skills and availability.",
+      "term": "3–6 months",
+      "paid": true,
+      "pay": null,
+      "checked": "2027-01-02",
+      "deadline": null
+    },
+    {
+      "id": "cerebralzip-techno-commercial-presales-intern",
+      "title": "Pre-Sales Techno-Commercial Intern",
+      "company": "CerebralZip",
+      "url": "https://wellfound.com/jobs/5238447-pre-sales-techno-commercial-intern-cyber-security-cyber-forensics",
+      "mode": "On-site",
+      "city": "Delhi, Mumbai, Ahmedabad, Jaipur, Raipur, Shimla",
+      "skills": [
+        "Pre-sales",
+        "Presentations",
+        "Customer communication"
+      ],
+      "work": "Support technical product demonstrations and customer discussions.",
+      "criteria": "Relevant final-year students or recent graduates. Practical digital forensics experience expected. Travel across India and client-site visits required. Travel allowance is separate.",
+      "term": "6 months, extendable",
+      "paid": true,
+      "pay": [
+        30000,
+        50000
+      ],
+      "checked": "2027-01-02",
+      "deadline": null
+    },
+    {
+      "id": "the-paddock-mumbai-ai-automation-intern",
+      "title": "AI & Automation Co-op",
+      "company": "The Paddock",
+      "url": "https://wellfound.com/jobs/5105925-ai-automation-co-op",
+      "mode": "On-site",
+      "city": "Mumbai",
+      "skills": [
+        "Automation",
+        "Prototyping",
+        "AI tools"
+      ],
+      "work": "Prototype AI workflows and build internal automations.",
+      "criteria": "Third- or fourth-year B.Tech preferred. Other candidates with strong project evidence may apply. In-person in Mumbai with offsites in Pali. Competitive stipend amount unspecified.",
+      "term": "12 weeks",
+      "paid": true,
+      "pay": null,
+      "checked": "2027-01-02",
+      "deadline": null
+    },
+    {
+      "id": "broadcastwell-india-ai-engineering-intern",
+      "title": "AI Engineering Intern",
+      "company": "Broadcastwell",
+      "url": "https://broadcastwell.com/careers/ai-engineering-intern",
+      "mode": "Remote",
+      "city": null,
+      "skills": [
+        "Programming",
+        "Text evaluation",
+        "Testing"
+      ],
+      "work": "Write small checks and compare AI responses against source material.",
+      "criteria": "Basic programming and a coursework, personal or team project are relevant. Degree, semester and Class 12 marks requirements are unspecified. 20 hours per week, fully remote in India. Start depends on completion of employer-of-record and payroll arrangements.",
+      "term": "12 weeks",
+      "paid": true,
+      "pay": [
+        30000,
+        30000
+      ],
+      "checked": "2027-01-02",
+      "deadline": "2027-02-28"
+    },
+    {
+      "id": "broadcastwell-india-software-engineering-intern",
+      "title": "Software Engineering Intern",
+      "company": "Broadcastwell",
+      "url": "https://broadcastwell.com/careers/software-engineering-intern",
+      "mode": "Remote",
+      "city": null,
+      "skills": [
+        "TypeScript",
+        "Web development",
+        "Testing"
+      ],
+      "work": "Implement and test bounded software changes with code review.",
+      "criteria": "Adult and eligible to work in India. TypeScript and web fundamentals required. Degree and semester unspecified. 20 hours per week, fully remote in India. Start depends on completion of employer-of-record and payroll arrangements.",
+      "term": "12 weeks",
+      "paid": true,
+      "pay": [
+        30000,
+        30000
+      ],
+      "checked": "2027-01-02",
+      "deadline": "2027-01-31"
     }
   ]
 }
